@@ -4,11 +4,11 @@ To get started, you will need to download two common utility programs:
 - [git](https://git-scm.com/downloads) - command line source control and interface to GitHub so we can download and keep up-to-date with MEL's source code
 - [CMake](https://cmake.org/download) - command line tool to generate platform, compiler, and hardware specific build files or workspaces from MEL's source code
 
-When installing **git**, be sure to check `Use Git from the Windows Command Prompt`; all other options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a command prompt anywhere and attempting to run them:
+When installing **git**, be sure to check `Use Git from the Windows Command Prompt`; all other options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a terminal anywhere and attempting to run them:
 
 ```shell
-C:\> git
-C:\> cmake
+C:\...> git
+C:\...> cmake
 ```
 
 If either program is not found, manually add it to the `PATH` by navigating to:
@@ -17,6 +17,15 @@ If either program is not found, manually add it to the `PATH` by navigating to:
 C:\Program Files\Git\bin
 C:\Program Files\CMake\bin
 ```
+
+Finally, let's go ahead and clone a fresh copy of the master MEL repository. Open a terminal in the location you wish to keep MEL and run the following git command:
+
+```shell
+C:\...> git clone https://github.com/epezent/MEL
+```
+
+This will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will no affect the master repository.
+
 ## Hardware Specific Setup
 
 Depending on how you use MEL, you will likely need to install a few additional hardware specific libraries. Note that you only need to follow steps for the hardware you plan to use.
