@@ -43,14 +43,14 @@ You may also want to ensure that your Quanser hardware is successfully recognize
 
 ### National Instruments RT Linux Embedded Devices (myRIO, cRIO)
 
-To use MEL with National Instruments embedded devices running real-time Linux, you will need the appropriate cross-compiler from NI and a few utility programs to aid in the deployment process. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's cross compiler. This binary does not executed on the *host*, but is instead transfered to the *target* NI device using SSH/SFTP protocols, where finally it can be executed.
+To use MEL with National Instruments embedded devices running real-time Linux, you will need the appropriate cross-compiler from NI and a few utility programs to aid in the deployment process. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's cross compiler. This binary is not executed on the *host*, but is instead transfered to the *target* NI device using SSH/SFTP protocols, where finally it can be executed.
 
 First you will need download the correct cross compiler:
 
 Host | x64 (cRIO) | ARM (myRIO)
 :---:|:---:|:---:
-**Windows** | [Download](http://www.ni.com/download/labview-real-time-module-2017/6762/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6761/en/)
-**Linux** | [Download](http://www.ni.com/download/labview-real-time-module-2017/6763/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6760/en/)
+Windows | [Download](http://www.ni.com/download/labview-real-time-module-2017/6762/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6761/en/)
+Linux | [Download](http://www.ni.com/download/labview-real-time-module-2017/6763/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6760/en/)
 
 MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc. If you want to change the installation directory, make sure you update CMakeLists.txt options `NI_X64_ROOT` and/or `NI_ARM_ROOT`.
 
