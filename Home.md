@@ -10,5 +10,6 @@ This wiki will walk you through everything you need to know about setting up, bu
         - [NI RT Linux Devices](https://github.com/epezent/MEL/wiki/Setting-Up#national-instruments-rt-linux-embedded-devices-myrio-crio)
         - [Myo Armband](https://github.com/epezent/MEL/wiki/Setting-Up#myo)
 2. [[Building|Building]]
-    - [Overview](https://github.com/epezent/MEL/wiki/Building#overview)
+    - [Cloning MEL](https://github.com/epezent/MEL/wiki/Building#cloning-mel-with-git)
+    - [CMake](https://github.com/epezent/MEL/wiki/Building#cmake)
 3. [[Creating MEL Projects|MEL Projects]]
