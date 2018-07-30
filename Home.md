@@ -5,11 +5,12 @@ This wiki will walk you through everything you need to know about setting up, bu
 ## Table of Contents
 1. [[Setting Up|Setting Up]]
     - [Required Setup](https://github.com/epezent/MEL/wiki/Setting-Up#required-setup)
-    - Hardware Specific Setup
+    - [Hardware Specific Setup](https://github.com/epezent/MEL/wiki/Setting-Up#hardware-specific-setup)
         - [Quanser DAQs](https://github.com/epezent/MEL/wiki/Setting-Up#quanser-daqs-q8-usb-q2-usb-qpide)
         - [NI RT Linux Devices](https://github.com/epezent/MEL/wiki/Setting-Up#national-instruments-rt-linux-embedded-devices-myrio-crio)
         - [Myo Armband](https://github.com/epezent/MEL/wiki/Setting-Up#myo)
-2. [[Building|Building]]
+2. [[Building MEL|Building]]
     - [Cloning MEL](https://github.com/epezent/MEL/wiki/Building#cloning-mel-with-git)
-    - [CMake](https://github.com/epezent/MEL/wiki/Building#cmake)
+    - [Generating Build Files](https://github.com/epezent/MEL/wiki/Building#generating-build-files-with-cmake)
+    - [Compiling Build Files](https://github.com/epezent/MEL/wiki/Building#compiling-build-files)
 3. [[Creating MEL Projects|MEL Projects]]

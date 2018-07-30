@@ -52,11 +52,11 @@ Host | x64 (cRIO) | ARM (myRIO)
 Windows | [Download](http://www.ni.com/download/labview-real-time-module-2017/6762/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6761/en/)
 Linux | [Download](http://www.ni.com/download/labview-real-time-module-2017/6763/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6760/en/)
 
-MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc. If you want to change the installation directory, make sure you update CMakeLists.txt options `NI_X64_ROOT` and/or `NI_ARM_ROOT`.
+MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
 
 >**Note:** If you prefer to save the compilers elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
 
-You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Make](https://www.gnu.org/software/make/) and [Nina](https://ninja-build.org/). `Make` comes pre-installed on most Linux distros, so you should be able to skip this step if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
+You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Make](https://www.gnu.org/software/make/) and [Ninja](https://ninja-build.org/). `Make` comes pre-installed on most Linux distros, so you should be able to skip this step if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
 
 **Ninja** - [Download](https://github.com/ninja-build/ninja/releases)
 
