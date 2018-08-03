@@ -1,7 +1,5 @@
 ## Creating Projects for MEL
 
-After the build/compile process has completed, the library binary will be output to `MEL/lib/`. To use MEL, you simply need to include the `MEL/include` directory and link to MEL.
-
 ### With CMake
 
 Since you already have CMake installed, here's a typical CMake folder structure and `CMakeLists.txt` to get you started:
