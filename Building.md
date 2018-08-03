@@ -60,7 +60,7 @@ Once you've decided which generator and options are required, you can call CMake
 > cmake .. -G "Ninja" -DNI_X64=ON -DEXAMPLES=ON
 ```
 
-Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on. By default, all options are off, so you needn't ever say `-D[OPT]=OFF`.
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on. By default, all options are off, so you needn't ever say `-D[OPT]=OFF`.
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files (e.g `makefiles`, `ninja.build`, `.sln` files, etc) among other CMake specific files. Next, we move on to compiling MEL from the generated build files.
 

@@ -40,10 +40,10 @@ target_link_libraries(MyApp MEL)
 ```
 Finally, to build your project open a command prompt at the top level of your project directory and run:
 ```shell
-cd build   # change directory to ./build
-cmake ..   # run CMake (optionally pass -G "Generator String" to specify a non-default generator)
+cd build                         # change directory to ./build
+cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
 ```
-That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler that compiled MEL and `MEL.dll` should be visible by your application.
+That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler/generator that compiled MEL and **`MEL.dll` should be visible by your application (e.g. copy it to your bin location) if you built MEL as a dynamic library**.
 
 ### With Visual Studio
 
