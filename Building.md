@@ -36,6 +36,8 @@ In addition to hardware specific options, there are a few generic options you ma
 
 |CMake Option|Effect|
 |---|---|
+|`MEL_STATIC`|Builds MEL as a static library (see bottom for details)|
+|`DISABLE_LOG`|Disables MEL's built in error logging system|
 |`EXAMPLES`|Builds MEL example applications|
 |`TESTS`|Builds MEL unit tests|
 |`MOVE_BINS`|Moves compiled binaries to top level of MEL in conventional `bin` and `lib` directories|
@@ -87,6 +89,12 @@ or
 ```shell
 > ninja
 ```
-The MEL library binary will be compiled to `MEL/build/MEL.lib` and example binaries will be compiled to `MEL/build/examples/`.
+The MEL library binary will be compiled to `MEL/build/MEL.dll` and example binaries will be compiled to `MEL/build/examples/`. To run examples, you will need to ensure that the examples can access `MEL.dll`. The easiest way to do this is to move `MEL.dll` to the same location as the example binaries. A more permanent solution is to add `MEL.dll` to a globally accessible location such as `C:/Windows/System32`.
 
->**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.lib` will be moved to `MEL/lib/` and example/test applications will be moved to `MEL/bin`. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
+>**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.dll`/`MEL.lib` will be moved to `MEL/lib/` and example/test applications will be moved to `MEL/bin`. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
+
+## Dynamic vs Static Compilation
+
+By default, MEL is built as a dynamic library. On windows, this is a `.dll` file, and on Linux it is a `.so` file. There are many reasons for this. First and foremost, MEL necessarily requires linkage to several external API libraries from different hardware vendors. By building MEL as a dynamic library, these libraries are bundled directly into MEL, meaning all you have to do is link you application against MEL. If you were to instead build MEL statically, you would also have to link your program against these external libraries, of which there may be several to keep track of. A second reason is that you will most likely use MEL for several different projects. Dynamic linkage allows you to share `MEL.dll` between all your projects, keep compile times and sizes at a minimum. Third, should the implementation of MEL functions change, you do not need to recompile your project; you simple need to swap the `MEL.dll` for the most recent version.
+
+Of course, there are reasons you may want to compile MEL statically. For instance, if you want to keep you application to single executable and require no dependency on `MEL.dll` you would link statically. Also, because there is some overhead to linking dynamically, you may choose to compile statically if you are concerned with code execution and/or loading times (though the difference is likely imperceptible). Note that if you choose to compile and link MEL statically, you will need to read through MEL's `CMakeLists.txt` to figure out which libraries MEL is linking against, and link against these in your own application.

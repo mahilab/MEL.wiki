@@ -80,6 +80,8 @@ If you plan to use MEL support for Thalmic Lab's Myo armband, you will need to d
 
 Install Myo Connect and run through the initial setup. Finally, save the SDK files to `C:/dev/myo-sdk-win-0.9.0`.
 
->**Note:** If you prefer to save the SDK elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
+>**Note:** If you prefer to save the SDK elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt). Also be aware that the Myo SDK is dynamically linked, meaning you will have to make `myo32.dll` or `myo64.dll` accessible by you MEL driven applications if you compile for it.
 
+## External Utilities
 
+MEL comes with Python and C# bindings for it's high-level communication classes, MELShare and MELNet. It also comes with an awesome real-time scoping application MELScope, which requires Python and PyQt to build from source. For Python/MELScope installation requirements, go [here](https://github.com/epezent/MEL/tree/master/melscope). For C# (e.g. if using [Unity Engine](https://unity3d.com/) for visualizations), you should be able to use [Visual Studio](https://www.visualstudio.com/) or [MonoDevelop](http://www.monodevelop.com/) as is.
