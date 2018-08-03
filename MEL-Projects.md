@@ -1,8 +1,8 @@
 ## Creating Projects for MEL
 
-After the build/compile process has completed, the library binary will be output to `MEL/lib/` while example executables will be output to `MEL/bin/`. To use MEL, you simply need to include the `MEL/include` directory and link to the MEL library binary.
+After the build/compile process has completed, the library binary will be output to `MEL/lib/`. To use MEL, you simply need to include the `MEL/include` directory and link to MEL.
 
-### CMake
+### With CMake
 
 Since you already have CMake installed, here's a typical CMake folder structure and `CMakeLists.txt` to get you started:
 ```
@@ -43,9 +43,9 @@ Finally, to build your project open a command prompt at the top level of your pr
 cd build   # change directory to ./build
 cmake ..   # run CMake (optionally pass -G "Generator String" to specify a non-default generator)
 ```
-That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler that compiled MEL.
+That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler that compiled MEL and `MEL.dll` should be visible by your application.
 
-### Visual Studio
+### With Visual Studio
 
 If you'd rather use Visual Studio for your projects, first create a new Visual Studio solution and project. Go to ``File > New > Project``. Choose **Win32 Console Application**  and give your Project and Solution a name. In the following wizard, uncheck **Precompiled Headers** (unless you know what they are and want to use them).
 

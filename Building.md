@@ -68,7 +68,7 @@ Once CMake has completed, the build folder will be populated with all of the nec
 
 Finally, we reach the point where we actually compile MEL. This will be different depending on the generator you used:
 
-**Visual Studio**
+**MSVC / Visual Studio**
 
 There a couple options here. The easiest is to let CMake's `build` command do all the hard work. In the same terminal as before:
 ```shell
