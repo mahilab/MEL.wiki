@@ -9,7 +9,6 @@ This wiki will walk you through everything you need to know about setting up, bu
         - [Quanser DAQs](https://github.com/epezent/MEL/wiki/Setting-Up#quanser-daqs-q8-usb-q2-usb-qpide)
         - [NI RT Linux Devices](https://github.com/epezent/MEL/wiki/Setting-Up#national-instruments-rt-linux-embedded-devices-myrio-crio)
         - [Myo Armband](https://github.com/epezent/MEL/wiki/Setting-Up#myo)
-    - [External Utilities](https://github.com/epezent/MEL/wiki/Setting-Up#external-utilities)
 2. [[Building MEL|Building]]
     - [Cloning MEL](https://github.com/epezent/MEL/wiki/Building#cloning-mel-with-git)
     - [Generating Build Files](https://github.com/epezent/MEL/wiki/Building#generating-build-files-with-cmake)
@@ -18,3 +17,4 @@ This wiki will walk you through everything you need to know about setting up, bu
 3. [[Creating MEL Projects|MEL Projects]]
     - [With CMake](https://github.com/epezent/MEL/wiki/MEL-Projects#with-cmake)
     - [With Visual Studio](https://github.com/epezent/MEL/wiki/MEL-Projects#with-visual-studio)
+4. [[MELScope|MELScope]]
