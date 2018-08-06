@@ -76,7 +76,7 @@ There a couple options here. The easiest is to let CMake's `build` command do al
 ```
 This will compile MEL under the `Release` configuration. You could also use `Debug` here as well if you want that configuration instead. The other option is to just open the generated `MEL.sln` file, where you can use Visual Studio's GUI interface to build MEL.
 
-The MEL library binary will be compiled to `MEL/build/Release/MEL.lib` and example binaries will be compiled to `MEL/build/examples/Release/`.
+The MEL library binary will be compiled to `MEL/build/Release/MEL.dll` and example binaries will be compiled to `MEL/build/examples/Release/`.
 
 **Make / Ninja**
 
