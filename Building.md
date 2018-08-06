@@ -57,7 +57,7 @@ Once you've decided which generator and options are required, you can call CMake
 
 **Example 3: NI myRIO w/ MEL examples**
 ```shell
-> cmake .. -G "Ninja" -DNI_X64=ON -DEXAMPLES=ON
+> cmake .. -G "Ninja" -DNI_ARM=ON -DEXAMPLES=ON
 ```
 
 Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on. By default, all options are off, so you needn't ever say `-D[OPT]=OFF`.
