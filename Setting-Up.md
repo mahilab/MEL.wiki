@@ -25,19 +25,26 @@ Depending on how you use MEL, you will likely need to install a few additional h
 
 > **Note:** Quanser DAQs only support Windows hosts!
 
-To use MEL with Quanser hardware (e.g. Q8 USB, Q2 USB, QPID, etc.), you must have the QUARC software installed. While MEL does not require most of QUARC's features (i.e. MATLAB/Simulink support), it does require that the necessary device drivers are installed and that the QUARC C/C++ headers and static libraries are available. Currently, installing all of QUARC is the only way to ensure this.
+To use MEL with Quanser hardware (e.g. Q8 USB, Q2 USB, QPID, etc.), you must have the HIL SDK installed. The SDK contains the necessary device drivers, C/C++ headers and static libraries. There are two options for obtaining the SDK: **1)** as a part of Quanser's QUARC software, or **2)** as a standalone installation obtained by contacting Quanser directly.
 
 You will first need to download and install [Microsoft Visual Studio](https://www.visualstudio.com/) which comes with the MSVC C++ compiler. QUARC's static libraries were built using this compiler, so **the MSVC compiler must be used when building MEL for Quanser hardware**.
 
-Next, install QUARC using the installation disc or files supplied with your Quanser hardware. Note that MEL Quanser support has no dependency on MATLAB/Simulink, but QUARC may require that they are installed to successfully complete its own installation.
+Next, install QUARC or the standalone HIL SDK using the installation disc or files supplied by Quanser. Note that MEL Quanser support has no dependency on MATLAB/Simulink, but QUARC may require that they are installed to successfully complete its own installation. The HIL SDK standalone can be installed without MATLAB present.
 
-After installing QUARC, ensure that it's C/C++ headers and static libraries are located in the following locations:
+After installing, ensure that the HIL C/C++ headers and static libraries are located in the following locations:
 ```shell
 C:/Program Files/Quanser/QUARC/include      # header files
 C:/Program Files/Quanser/QUARC/lib/windows  # 32-bit libraries
 C:/Program Files/Quanser/QUARC/lib/win64    # 64-bit libraries
 ```
-You may also want to ensure that your Quanser hardware is successfully recognized by Windows by checking for its existence in `Device Manager` when it is plugged in and powered on.
+or
+```shell
+C:/Program Files/Quanser/HIL SDK/include      # header files
+C:/Program Files/Quanser/HIL SDK/lib/windows  # 32-bit libraries
+C:/Program Files/Quanser/HIL SDK/lib/win64    # 64-bit libraries
+```
+
+You may also want to ensure that your Quanser hardware is successfully recognized by Windows by checking for its existence in `Device Manager` under `Universal Serial Bus controllers` when it is plugged in and powered on.
 
 >**Note:** If you prefer to install QUARC elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
 
