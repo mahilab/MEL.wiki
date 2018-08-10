@@ -2,19 +2,19 @@
 
 ### With CMake
 
-Since you already have CMake installed, here's a typical CMake folder structure and `CMakeLists.txt` to get you started:
-```
-my_project
-├── bin
-├── build
-├── include
-|   ├── MyClass.hpp
-|   ├── ...
-├── src
-|   ├── MyClass.cpp
-|   ├── ...
-|   ├── main.cpp
-├── CMakeLists.txt
+Since you already have CMake installed, here's a typical C++ project folder structure and `CMakeLists.txt` to get you started:
+```shell
+my_project            # top level of your project
+├── bin               # conventionally where compiled binaries (applications) go
+├── build             # conventionally where building occurs
+├── include           # where your header files live
+    ├── MyClass.hpp
+    ├── ...
+├── src               # where your source files live
+    ├── MyClass.cpp
+    ├── ...
+    ├── main.cpp
+├── CMakeLists.txt    # your top-level CMakeLists.txt
 ```
 
 The `CMakeLists.txt` would then look like this:
@@ -32,10 +32,14 @@ include_directories("include" "/path/to/.../MEL/include")
 # indicate where MEL.lib is
 link_directories("/path/to/.../MEL/lib")
 # create application
-add_executable(MyApp include/MyClass.hpp src/MyClass.cpp ... src/main.cpp)
+add_executable(MyApp include/MyClass.hpp src/MyClass.cpp src/main.cpp)
 # link MEL
 target_link_libraries(MyApp MEL)
 ```
+You can save yourself some time by downloading the provided [project template](https://github.com/epezent/MEL/tree/master/util/template). 
+
+> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), you must enable the cross-compiler in CMakeLists.txt *before creating your project*. The steps for doing this are provided in the [project template](https://github.com/epezent/MEL/tree/master/util/template).
+
 Finally, to build your project open a command prompt at the top level of your project directory and run:
 ```shell
 cd build                         # change directory to ./build
