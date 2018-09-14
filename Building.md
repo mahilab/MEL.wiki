@@ -5,10 +5,10 @@ Because MEL is a cross-platform library supporting multiple third party hardware
 The first step to building MEL is, of course, downloading all of it's source material. Open a terminal in the location you wish to keep MEL and run the following `git` command:
 
 ```shell
-> git clone https://github.com/epezent/MEL # make local copy of MEL repository
+> git clone https://github.com/mahilab/MEL # make local copy of MEL repository
 ```
 
-This will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will not affect the master repository unless they are submitted for a pull request and accepted (see [[Contributing|Contribution]]).
+This will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will not affect the master repository unless they are submitted for a pull request and accepted.
 
 ## Generating Build Files with CMake
 
