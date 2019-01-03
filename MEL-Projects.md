@@ -62,4 +62,4 @@ Right-click your project in the Solution Explorer and select **Properties**. Mak
 - Linker > Input > Additional Dependencies
     - **append:** `MEL.lib;`
 
-> **Note:** If you built MEL as a static library, you will have to manually link your project against all of the external libaries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
+> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC`. You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
