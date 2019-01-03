@@ -40,7 +40,7 @@ You can save yourself some time by downloading the provided [project template](h
 
 > **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), you must enable the cross-compiler in CMakeLists.txt *before creating your project*. The steps for doing this are provided in the [project template](https://github.com/mahilab/MEL/tree/master/util/template). 
 
-> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`).
+> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
 
 Finally, to build your project open a command prompt at the top level of your project directory and run:
 ```shell
@@ -48,8 +48,6 @@ cd build                         # change directory to ./build
 cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
 ```
 That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler/generator that compiled MEL and **`MEL.dll` should be visible by your application (e.g. copy it to your bin location) if you built MEL as a dynamic library**.
-
-> **Note:** If you built MEL as a static library, you will have to manually link your project against all of the external libaries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
 
 ### With Visual Studio
 
