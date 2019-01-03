@@ -38,7 +38,9 @@ target_link_libraries(MyApp MEL)
 ```
 You can save yourself some time by downloading the provided [project template](https://github.com/epezent/MEL/tree/master/util/template). 
 
-> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), you must enable the cross-compiler in CMakeLists.txt *before creating your project*. The steps for doing this are provided in the [project template](https://github.com/mahilab/MEL/tree/master/util/template). In addition, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`).
+> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), you must enable the cross-compiler in CMakeLists.txt *before creating your project*. The steps for doing this are provided in the [project template](https://github.com/mahilab/MEL/tree/master/util/template). 
+
+> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`).
 
 Finally, to build your project open a command prompt at the top level of your project directory and run:
 ```shell
