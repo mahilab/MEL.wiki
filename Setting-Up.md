@@ -56,8 +56,8 @@ First you will need download the correct cross compiler:
 
 Host | x64 (cRIO) | ARM (myRIO)
 :---:|:---:|:---:
-Windows | [Download](http://www.ni.com/download/labview-real-time-module-2017/6762/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6761/en/)
-Linux | [Download](http://www.ni.com/download/labview-real-time-module-2017/6763/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2017/6760/en/)
+Windows | [Download](http://www.ni.com/download/labview-real-time-module-2018/7810/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7813/en/)
+Linux | [Download](http://www.ni.com/download/labview-real-time-module-2018/7811/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7812/en/)
 
 MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
 
