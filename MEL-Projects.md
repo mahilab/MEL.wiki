@@ -49,17 +49,25 @@ cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
 ```
 That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler/generator that compiled MEL and **`MEL.dll` should be visible by your application (e.g. copy it to your bin location) if you built MEL as a dynamic library**.
 
-### With Visual Studio
+### With Visual Studio (Manual Setup)
 
-If your project is for hardware which requires MSVC, and you'd rather use Visual Studio to manage your projects, first create a new Visual Studio solution and project. Go to ``File > New > Project``. Choose **Win32 Console Application**  and give your Project and Solution a name. In the following wizard, uncheck **Precompiled Headers** (unless you know what they are and want to use them).
+> **Wait!:** Why aren't you just using the CMake template above?! CMake will automatically generate Visual Studio .sln solution files for you, sparing you of the tedious steps that follow. Once CMake generates the .sln file, you can use the Visual Studio IDE as you normally would.
 
-Right-click your project in the Solution Explorer and select **Properties**. Make the following changes/additions:
+First create a new Visual Studio solution and project. Go to ``File > New > Project``. Choose **Win32 Console Application**  and give your Project and Solution a name. In the following wizard, uncheck **Precompiled Headers** (unless you know what they are and want to use them).
+
+Right-click your project in the Solution Explorer and select **Properties**. Set **Configuration** and **Platform** to the same configuration MEL was built with (either Release/Debug and x86/x64). 
+
+Now make the following changes/additions:
 
 - C/C++ > General > Additional Include Directories
     - **append:** `C:\path\to\...\MEL\include;`
 - Linker > General > Additional Library Directories
-    - **append:** `C:\path\to\...\MEL\lib;`
+    - **append:** `C:\path\to\...\MEL\build\{config};`
 - Linker > Input > Additional Dependencies
     - **append:** `MEL.lib;`
 
-> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC`. You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
+where {config} is either Release or Debug. Note that if you built both configurations of MEL, you can set up both in Visual Studio be repeating the steps above but with the other **Configuration** selected. 
+
+You should now be ready start your project. Make sure you are in the correct Configuration/Platform before you build your project. Finally, ensure that **`MEL.dll` will be visible by your executable by copying it to the location Visual Studio outputs your `.exe` upon build completion**.
+
+> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (append MEL_STATIC; to Configuration Properties > C/C++ > Preprocessor > Preprocessor Definitions). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
