@@ -16,5 +16,5 @@ This wiki will walk you through everything you need to know about setting up, bu
     - [Dynamic vs Static Compilation](https://github.com/epezent/MEL/wiki/Building#dynamic-vs-static-compilation)
 3. [[Creating MEL Projects|MEL Projects]]
     - [With CMake](https://github.com/epezent/MEL/wiki/MEL-Projects#with-cmake)
-    - [With Visual Studio](https://github.com/epezent/MEL/wiki/MEL-Projects#with-visual-studio)
+    - [With Visual Studio (Manual Setup)](https://github.com/epezent/MEL/wiki/MEL-Projects#with-visual-studio)
 4. [[MELScope|MELScope]]
