@@ -41,13 +41,13 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now you must choose the generator and options you wish CMake to use. Consult the [Getting Started]() page for details. For example, if you're targeting myRIO and plan to use the Ninja generator:
+Now you must choose the generator and options you wish CMake to use. Consult the [[Getting Started|Getting Started]] page for details. For example, if you're targeting myRIO and plan to use the Ninja generator:
 
 ```shell
-> cmake .. -G "Ninja" -NI_ARM=ON -DEXAMPLES=ON
+> cmake .. -G "Ninja" -NI_ARM=ON -D EXAMPLES=ON
 ```
 
-Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on.
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D [OPT]=ON` turns the specified option on.
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
