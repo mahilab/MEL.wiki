@@ -44,7 +44,7 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 Now you must choose the generator and options you wish CMake to use. Consult the [[Getting Started|Getting Started]] page for details. For example, if you're targeting myRIO and plan to use the Ninja generator:
 
 ```shell
-> cmake .. -G "Ninja" -NI_ARM=ON -D EXAMPLES=ON
+> cmake .. -G "Ninja" -D NI_ARM=ON -D EXAMPLES=ON
 ```
 
 Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D [OPT]=ON` turns the specified option on.
