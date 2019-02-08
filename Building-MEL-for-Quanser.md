@@ -35,7 +35,7 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now you must choose the generator and options you wish CMake to use. Consult the [Getting Started]() page for details. More than likely you will want to use CMake with the following options:
+Now you must choose the generator and options you wish CMake to use. Consult the [[Getting Started|Getting Started]] page for details. More than likely you will want to use CMake with the following options:
 
 ```shell
 > cmake .. -G "Visual Studio 15 2017 Win64" -D QUANSER=ON -D EXAMPLES=ON
