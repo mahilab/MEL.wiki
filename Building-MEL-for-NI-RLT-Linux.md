@@ -68,13 +68,21 @@ The MEL library binary will be compiled to `MEL/build/libMEL.so` and example bin
 
 Ensure your host PC and NI device are on the same local network. This can be accomplished by connecting via Ethernet, USB (emulated Ethernet) or over WiFi depending on the device. Open NI Measurement and Automation Explorer (MAX), find your device under `Remote Systems`, and obtain your devices IP address.
 
+[[images/ni_max.PNG|height = 250px]]
+
 Open WinSCP and login into the device over SSH:
+
+[[images/winscp_login.png|height = 250px]]
 
 You should now be able to see the folders and files on the device in the right hand-side of WinSCP:
 
-Navigate to `/home/[username]/` and create a folder names `MEL` and two sub-folders `examples` and `lib`:
+[[images/winscp_files.png|height = 400px]]
 
-Copy the built `libMEL.so` from the host to `/home/[username]/MEL/lib' and each example binary to `/home/[username]/MEL/examples`.
+Navigate to `/home/[username]/` and create a folder names `MEL` and two sub-folders `examples` and `lib`.
+
+[[images/winscp_mel.PNG|height = 100px]]
+
+Copy the built `libMEL.so` from the host to `/home/[username]/MEL/lib` and each example binary to `/home/[username]/MEL/examples`.
 
 
 
