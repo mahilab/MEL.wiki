@@ -1,4 +1,4 @@
->**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository.
+>**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository. It also assumes you have installed the appropriate device drivers and software from National Instruments, including NI MAX (see [myRIO](http://www.ni.com/product-documentation/14603/en/), [cRIO](http://www.ni.com/download/compactrio-device-drivers-january-2019/7833/en/))
 
 >**Note for DAQ Users:** Using MEL with National Instruments embedded devices running real-time Linux (RLT) is slightly different than with plug-and-play DAQs like Quanser's Q8-USB or NI's own DAQmx devices. Where as with those devices code is compiled for and run on a host PC like Windows, the code you write for NI RLT devices is actually run on the device itself. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's provided *cross compiler*. This binary is not executed on the *host*, but is instead transfered to the *target* NI device where finally it can be executed.
 
@@ -62,10 +62,24 @@ or
 ```shell
 > ninja
 ```
-The MEL library binary will be compiled to `MEL/build/MEL.dll` and example binaries will be compiled to `MEL/build/examples/`.
+The MEL library binary will be compiled to `MEL/build/libMEL.so` and example binaries will be compiled to `MEL/build/examples/`.
 
 ## Transferring Binaries
 
-Coming soon...
+Ensure your host PC and NI device are on the same local network. This can be accomplished by connecting via Ethernet, USB (emulated Ethernet) or over WiFi depending on the device. Open NI Measurement and Automation Explorer (MAX), find your device under `Remote Systems`, and obtain your devices IP address.
+
+Open WinSCP and login into the device over SSH:
+
+You should now be able to see the folders and files on the device in the right hand-side of WinSCP:
+
+Navigate to `/home/[username]/` and create a folder names `MEL` and two sub-folders `examples` and `lib`:
+
+Copy the built `libMEL.so` from the host to `/home/[username]/MEL/lib' and each example binary to `/home/[username]/MEL/examples`.
+
+
+
+
+
+
 
 
