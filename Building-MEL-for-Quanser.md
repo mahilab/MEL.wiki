@@ -38,10 +38,10 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 Now you must choose the generator and options you wish CMake to use. Consult the [Getting Started]() page for details. More than likely you will want to use CMake with the following options:
 
 ```shell
-> cmake .. -G "Visual Studio 15 2017 Win64" -DQUANSER=ON -DEXAMPLES=ON
+> cmake .. -G "Visual Studio 15 2017 Win64" -D QUANSER=ON -D EXAMPLES=ON
 ```
 
-Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on.
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D [OPT]=ON` turns the specified option on.
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
