@@ -57,8 +57,8 @@ In addition to hardware specific options, there are a few generic options you ma
 
 Detailed guides for using CMake to generate your build files can be found at the following links:
 
-[[Building MEL for Quanser (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
-[[Building MEL for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
+- [[Building MEL for Quanser (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
+- [[Building MEL for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
 
 ## Dynamic vs Static Compilation
 
