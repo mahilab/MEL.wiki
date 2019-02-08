@@ -5,8 +5,8 @@ This wiki will walk you through everything you need to know about setting up, bu
 ## Table of Contents
 1. [[Getting Started|Getting Started]]
 2. Building MEL...
-  - [[...for Quanser DAQs (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
-  - [[...for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
-  - [[...for Misc Hardware (Myo, etc.)|Misc Hardware]]
+    - ...[[for Quanser DAQs (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
+    - ...[[for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
+    - ...[[for Misc Hardware (Myo, etc.)|Misc Hardware]]
 4. [[Creating MEL Projects|MEL Projects]]
 5. [[MELScope|MELScope]]
