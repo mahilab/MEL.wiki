@@ -1,1 +1,70 @@
-# Building MEL for NI RLT Linux (myRIO, cRIO)
+>**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository.
+
+>**Note for DAQ Users:** Using MEL with National Instruments embedded devices running real-time Linux is slightly different than with plug-and-play DAQs like Quanser's Q8-USB or NI's own DAQmx devices. Where as with those devices code is compiled for and run on a host PC like Windows, the code you write for NI-DAQmx is actually run on the device itself. These devices run NI's real-time Linux kernel and have direct access to the DAQ registers. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's provided *cross compiler*. This binary is not executed on the *host*, but is instead transfered to the *target* NI device where finally it can be executed.
+
+### Required Setup and Installation
+
+To use MEL with National Instruments embedded devices running real-time Linux, you will need the appropriate cross-compiler from NI and a few utility programs to aid in the deployment process. First, download the correct cross-compiler:
+
+Host System | NI RLT x64 (cRIO) | NI RLT ARM (myRIO)
+:---:|:---:|:---:
+Windows | [Download](http://www.ni.com/download/labview-real-time-module-2018/7810/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7813/en/)
+Linux | [Download](http://www.ni.com/download/labview-real-time-module-2018/7811/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7812/en/)
+
+MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
+
+>**Note:** If you prefer to save the compilers elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
+
+You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Make](https://www.gnu.org/software/make/) and [Ninja](https://ninja-build.org/). `Make` comes pre-installed on most Linux distros, so you should be able to skip this step if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
+
+**Ninja** - [Download](https://github.com/ninja-build/ninja/releases)
+
+You can save `ninja.exe` wherever you like, just make sure its location is added to the `PATH` system variable and that it can be executed from your command prompt/terminal.
+
+> **Note:** Windows does not come with `Make` pre-installed, but it can be acquired by downloading a GNU based compiler such as [MinGW](http://www.mingw.org/) or [MinGW-w64](https://mingw-w64.org/doku.php). The tool will be found in the compiler's `bin` folder as `mingw32-make.exe` instead of the expected `make.exe`. You can create a copy named `make.exe` and ensure it is added to the `PATH` system variable if you really want to use `Make` instead of `Ninja`. However, this is not recommmended.
+
+Finally, you will need SFTP and SSH clients for you host platform. The SFTP client will allow you to transfer binaries and files from the host to the NI target, while the SSH client will allow you to open a terminal into the target from the host. On Windows, the two best options are [WinSCP](https://winscp.net) for SFTP and [PuTTY](https://www.putty.org/) for SSH:
+
+**WinSCP** - [Download](https://winscp.net/eng/download.php)
+
+**PuTTY** - [Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+Install both programs using the provided installers and default options.
+
+### Generating Build Files with CMake
+
+Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the following commands:
+
+```shell
+> mkdir build  # make new directory for our out-of-place build
+> cd build     # change directory to ./MEL/build
+```
+> **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
+
+Now you must choose the generator and options you wish CMake to use. Consult the [Getting Started]() page for details. For example, if you're targeting myRIO and plan to use the Ninja generator:
+
+```shell
+> cmake .. -G "Ninja" -NI_ARM=ON -DEXAMPLES=ON
+```
+
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on.
+
+Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
+
+## Building
+
+Compiling with `Make` or `Ninja` is super simple. In the same terminal as before just call:
+
+```shell
+> make
+```
+or
+```shell
+> ninja
+```
+The MEL library binary will be compiled to `MEL/build/MEL.dll` and example binaries will be compiled to `MEL/build/examples/`.
+
+## Transferring Binaries
+
+
+
