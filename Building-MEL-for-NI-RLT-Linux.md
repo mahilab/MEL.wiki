@@ -1,6 +1,6 @@
 >**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository.
 
->**Note for DAQ Users:** Using MEL with National Instruments embedded devices running real-time Linux is slightly different than with plug-and-play DAQs like Quanser's Q8-USB or NI's own DAQmx devices. Where as with those devices code is compiled for and run on a host PC like Windows, the code you write for NI-DAQmx is actually run on the device itself. These devices run NI's real-time Linux kernel and have direct access to the DAQ registers. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's provided *cross compiler*. This binary is not executed on the *host*, but is instead transfered to the *target* NI device where finally it can be executed.
+>**Note for DAQ Users:** Using MEL with National Instruments embedded devices running real-time Linux (RLT) is slightly different than with plug-and-play DAQs like Quanser's Q8-USB or NI's own DAQmx devices. Where as with those devices code is compiled for and run on a host PC like Windows, the code you write for NI RLT devices is actually run on the device itself. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's provided *cross compiler*. This binary is not executed on the *host*, but is instead transfered to the *target* NI device where finally it can be executed.
 
 ### Required Setup and Installation
 
