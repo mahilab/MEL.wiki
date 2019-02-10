@@ -6,8 +6,12 @@ The easiest way to get started is to download and run the [LabVIEW 2018 myRIO So
 
 >**Note:** Rice University students can find the site wide LabVIEW serial [here](https://kb.rice.edu/page.php?id=69000).
 
-## Updating myRIO Firmware
+## Updating myRIO Firmware and Software
 
+After you have finished installing the software, power your myRIO and connect it to your computer via USB. Open NI MAX and locate your device under `Remote Systems`. If `Firmware Version` is less than `6.0.0f1`,  click `Update Firmware` and select `myRIO-1900_6.0.0.cfg`. Login to your device if prompted (if unsure, try `admin` as the username and leave the password blank).
 
+Once the firmware has been update, expand your device under `Remote Systems`, right-click `Software` and select `Add/Remove Software`. Under `LabVIEW Real-Time 18.0.0`, select `NI myRIO 18.0 - May 2018` and select Next. Leave all options as default but select `NI-Watchdog 18.0.0` under `Protocols and Buses`. Complete the installation.
 
-## Configuring myRIO for MEL support
+Back in MAX, under `Startup Settings` select `Enable Secure Shell Server (sshd)`.
+
+Finally, update the device time on the `Time Settings` tab.
