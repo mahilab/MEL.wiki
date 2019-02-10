@@ -21,4 +21,4 @@ Back in MAX, under `Startup Settings` select `Enable Secure Shell Server (sshd)`
 [[images/myrio_max_startup.png|height = 200px]]
 
 
-Finally, you may wish to update the device time on the `Time Settings` tab found near the bottom of MAX.
+You may wish to update the device time on the `Time Settings` tab found near the bottom of MAX. Finally, click the `Save` icon at the top of MAX. The device will reboot.
