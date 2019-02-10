@@ -91,6 +91,8 @@ Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder
 
 [[images/winscp_examples.png|height = 400px]]
 
+> **Note:** For myRIO, you must also copy the default FPGA personality bitfile to the correct location on the device. Upload [NiFpga_MyRio1900Fpga60.lvbitx](https://github.com/mahilab/MEL/tree/master/src/MEL/Daq/NI/myRIO/Detail/MyRioFpga60) to `/var/local/natinst/bitfiles/`.
+
 Finally, restart the device so that `libMEL.so` will be loaded on boot.
 
 ## Running the Examples
