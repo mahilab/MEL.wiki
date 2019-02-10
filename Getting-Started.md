@@ -4,7 +4,7 @@ To get started, you will need to download two common utility programs:
 - [git](https://git-scm.com/downloads) - command line source control and interface to GitHub so we can download and keep up-to-date with MEL's source code
 - [CMake](https://cmake.org/download) - command line tool to generate platform, compiler, and hardware specific build files or workspaces from MEL's source code
 
-When installing **git**, be sure to check `Use Git from the Windows Command Prompt`; all other options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a terminal anywhere and attempting to run them:
+When installing **git**, all options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a terminal anywhere and attempting to run them:
 
 ```shell
 > git
