@@ -13,6 +13,9 @@ Linux | [Download](http://www.ni.com/download/labview-real-time-module-2018/7811
 
 You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents of the `.tar.xz`. MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
 
+[[images/nirlt_location.png|height = 150px]]
+
+
 >**Note:** If you prefer to save the compilers elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
 
 You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Make](https://www.gnu.org/software/make/) and [Ninja](https://ninja-build.org/). `Make` comes pre-installed on most Linux distros, so you should be able to skip this step if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
