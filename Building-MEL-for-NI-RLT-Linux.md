@@ -80,7 +80,7 @@ You should now be able to see the folders and files on the device in the right h
 
 Copy the built `libMEL.so` from the host to `/usr/local/lib`. This will make it globabally accessible by all MEL based programs.
 
-Navigate to `/home/[username]/` and create a folder named `MEL` and wsub-folder `examples`, then over each example binary.
+Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary.
 
 
 
