@@ -18,7 +18,7 @@ The easiest way to use MELScope is to simply download the standalone release:
 
 [MELScope v0.2.2](https://github.com/mahilab/MEL/releases/download/v1.0.0/MELScope_v0.2.2.zip)
 
-The application name `MELScope.exe`. You may wish to pin this to your taskbar for convenience.
+Extract the `.zip` to the location of your choice and run `MELScope.exe`. You may wish to pin MELScope to your taskbar for convenience.
 
 ## Installation (Python 2.7)
 
