@@ -18,13 +18,11 @@ You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents
 
 >**Note:** If you prefer to save the compilers elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
 
-You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Make](https://www.gnu.org/software/make/) and [Ninja](https://ninja-build.org/). `Make` comes pre-installed on most Linux distros, so you should be able to skip this step if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
+You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Ninja](https://ninja-build.org/) and [Make](https://www.gnu.org/software/make/). `Make` comes pre-installed on most Linux distros, so you should use it if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
 
 **Ninja** - [Download](https://github.com/ninja-build/ninja/releases)
 
-You can save `ninja.exe` wherever you like, just make sure its location is [added](https://www.google.com/search?q=add+variable+to+path&rlz=1C1GCEV_enUS835US835&oq=add+vari&aqs=chrome.2.69i57j0l5.4384j0j7&sourceid=chrome&ie=UTF-8) to the `PATH` system variable and that it can be executed from your command prompt/terminal.
-
-> **Note:** Windows does not come with `Make` pre-installed, but it can be acquired by downloading a GNU based compiler such as [MinGW](http://www.mingw.org/) or [MinGW-w64](https://mingw-w64.org/doku.php). The tool will be found in the compiler's `bin` folder as `mingw32-make.exe` instead of the expected `make.exe`. You can create a copy named `make.exe` and ensure it is added to the `PATH` system variable if you really want to use `Make` instead of `Ninja`. However, this is not recommmended.
+You can save `ninja.exe` wherever you like (e.g. `C:/bin/`), just make sure its location is [added](https://www.google.com/search?q=add+variable+to+path&rlz=1C1GCEV_enUS835US835&oq=add+vari&aqs=chrome.2.69i57j0l5.4384j0j7&sourceid=chrome&ie=UTF-8) to the `PATH` system variable and that it can be executed from your command prompt/terminal.
 
 Finally, you will need SFTP and SSH clients for your host platform. The SFTP client will allow you to transfer binaries and files from the host to the NI target, while the SSH client will allow you to open a terminal into the target from the host. On Windows, the two best options are [WinSCP](https://winscp.net) for SFTP and [PuTTY](https://www.putty.org/) for SSH:
 
@@ -81,9 +79,13 @@ You should now be able to see the folders and files on the device in the right h
 
 [[images/winscp_files.png|height = 400px]]
 
-Copy the built `libMEL.so` from the host to `/usr/local/lib`. This will make it globabally accessible by all MEL based programs.
+In WinSCP, go to `Options > Preferences > Transfer`. With `Default` selected, click `Edit...`. Under `Upload options`, check `Set permissions:` and click the `...` button. Check all Read (R), Write (W), and Execute (X) boxes. The octal should change to `0777`. This will ensure anything we upload to the device over WinSCP can be read, written, and executed.
 
-Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary.
+[[images/winscp_upload.png|height = 400px]]
+
+Drag and drop the recently built `libMEL.so` from the host to `/usr/local/lib`. This will make it globally accessible by all MEL based programs. Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. Finally, restart the device so that `libMEL.so` will be loaded on boot.
+
+## Running the Examples
 
 
 
