@@ -83,7 +83,13 @@ In WinSCP, go to `Options > Preferences > Transfer`. With `Default` selected, cl
 
 [[images/winscp_upload.png|height = 400px]]
 
-Drag and drop the recently built `libMEL.so` from the host to `/usr/local/lib`. This will make it globally accessible by all MEL based programs. Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. Finally, restart the device so that `libMEL.so` will be loaded on boot.
+Drag and drop the recently built `libMEL.so` from the host to `/usr/local/lib`. This will make it globally accessible by all MEL based programs. 
+
+[[images/winscp_libMEL.png|height = 100px]]
+
+Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. Finally, restart the device so that `libMEL.so` will be loaded on boot.
+
+[[images/winscp_exampls.png|height = 400px]]
 
 ## Running the Examples
 
