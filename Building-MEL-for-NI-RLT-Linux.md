@@ -89,7 +89,7 @@ Drag and drop the recently built `libMEL.so` from the host to `/usr/local/lib`. 
 
 Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. Finally, restart the device so that `libMEL.so` will be loaded on boot.
 
-[[images/winscp_exampls.png|height = 400px]]
+[[images/winscp_examples.png|height = 400px]]
 
 ## Running the Examples
 
