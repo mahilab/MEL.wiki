@@ -11,7 +11,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 1. [[Getting Started|Getting Started]]
 2. [[Installing myRIO Software|Installing myRIO Software]]
 3. [[Building MEL|Building MEL for NI RLT Linux]]
-4. [[Setting Up a Sublime Text IDE|Setting Up a Sublime Text IDE]]
+4. [[Setting Up a Sublime Text IDE|Setting Up a Sublime Text C++ IDE]]
 5. [[Creating MEL Projects|MEL Projects]]
 
 ## MELScope
