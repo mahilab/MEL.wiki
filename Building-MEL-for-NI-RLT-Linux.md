@@ -26,7 +26,7 @@ You can save `ninja.exe` wherever you like, just make sure its location is [adde
 
 > **Note:** Windows does not come with `Make` pre-installed, but it can be acquired by downloading a GNU based compiler such as [MinGW](http://www.mingw.org/) or [MinGW-w64](https://mingw-w64.org/doku.php). The tool will be found in the compiler's `bin` folder as `mingw32-make.exe` instead of the expected `make.exe`. You can create a copy named `make.exe` and ensure it is added to the `PATH` system variable if you really want to use `Make` instead of `Ninja`. However, this is not recommmended.
 
-Finally, you will need SFTP and SSH clients for you host platform. The SFTP client will allow you to transfer binaries and files from the host to the NI target, while the SSH client will allow you to open a terminal into the target from the host. On Windows, the two best options are [WinSCP](https://winscp.net) for SFTP and [PuTTY](https://www.putty.org/) for SSH:
+Finally, you will need SFTP and SSH clients for your host platform. The SFTP client will allow you to transfer binaries and files from the host to the NI target, while the SSH client will allow you to open a terminal into the target from the host. On Windows, the two best options are [WinSCP](https://winscp.net) for SFTP and [PuTTY](https://www.putty.org/) for SSH:
 
 **WinSCP** - [Download](https://winscp.net/eng/download.php)
 
