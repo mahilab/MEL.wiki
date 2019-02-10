@@ -2,10 +2,6 @@
 
 ![MELScope](https://github.com/epezent/MEL/blob/master/src/MELScope/melscope_screen.png)
 
-## Developers
-
-- [Evan Pezent](http://evanpezent.com) (epezent@rice.edu)
-
 ## About
 
 MELScope is a real-time signal plotting GUI for MEL. It communicates with MEL driven applications through the **MELShare** shared memory framework. Using MELScope is simple: First, you create MELShare map(s) storing a vector of doubles in your C++ MEL application to which you write updated values at some specific rate (typically this happens in your control loop). Next, in MELScope you add these MELShare maps by their string name. MELScope will then begin to plot whatever values are stored on the MELShare maps.
