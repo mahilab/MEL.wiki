@@ -9,9 +9,9 @@ This wiki will walk you through everything you need to know about setting up, bu
 
 ## NI myRIO Users (myRIO, cRIO)
 1. [[Getting Started|Getting Started]]
-2. [[Installing National Instruments Software|Installing myRIO Software]]
+2. [[Installing myRIO Software|Installing myRIO Software]]
 3. [[Building MEL|Building MEL for NI RLT Linux]]
-4. [[Sublime Text IDE Setup]]
+4. [[Setting Up a Sublime Text IDE|Setting Up a Sublime Text IDE]]
 5. [[Creating MEL Projects|MEL Projects]]
 
 ## MELScope
