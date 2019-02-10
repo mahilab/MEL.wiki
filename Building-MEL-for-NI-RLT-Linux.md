@@ -19,7 +19,7 @@ You will also need a CMake compatible build system for the GNU-based cross compi
 
 **Ninja** - [Download](https://github.com/ninja-build/ninja/releases)
 
-You can save `ninja.exe` wherever you like, just make sure its location is added to the `PATH` system variable and that it can be executed from your command prompt/terminal.
+You can save `ninja.exe` wherever you like, just make sure its location is [added](add variable to path) to the `PATH` system variable and that it can be executed from your command prompt/terminal.
 
 > **Note:** Windows does not come with `Make` pre-installed, but it can be acquired by downloading a GNU based compiler such as [MinGW](http://www.mingw.org/) or [MinGW-w64](https://mingw-w64.org/doku.php). The tool will be found in the compiler's `bin` folder as `mingw32-make.exe` instead of the expected `make.exe`. You can create a copy named `make.exe` and ensure it is added to the `PATH` system variable if you really want to use `Make` instead of `Ninja`. However, this is not recommmended.
 
