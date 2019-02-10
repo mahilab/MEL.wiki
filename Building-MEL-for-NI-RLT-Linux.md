@@ -87,13 +87,31 @@ Drag and drop the recently built `libMEL.so` from the host to `/usr/local/lib`. 
 
 [[images/winscp_libMEL.png|height = 100px]]
 
-Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. Finally, restart the device so that `libMEL.so` will be loaded on boot.
+Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. 
 
 [[images/winscp_examples.png|height = 400px]]
 
+Finally, restart the device so that `libMEL.so` will be loaded on boot.
+
 ## Running the Examples
 
+Open `PuTTY`. Enter your devices IP address and select `Open`. If you prompted to trust the device, select `Yes`.
 
+[[images/putty_login.png|height = 400px]]
+
+In the `PuTTY` terminal, enter your device login information (e.g. `admin`, blank password).
+
+[[images/putty_terminal.png|height = 400px]]
+
+Run the following commands:
+
+```shell
+> cd ~/MEL/examples # change location to MEL examples directory
+> ls                # list all files located in directory
+> ./hello_world     # runs MEL hello_world example, prints "Hello, World!"
+```
+
+> **Note:** If you get error message `./hello_world: error while loading shared libraries: libMEL.so: cannot open shar                              ed object file: No such file or directory` then you either forgot to copy over the `libMEL.so` binary in the previous section and/or forgot to reboot your device.
 
 
 
