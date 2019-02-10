@@ -4,7 +4,7 @@
 
 ### Required Setup and Installation
 
-To use MEL with National Instruments embedded devices running real-time Linux, you will need the appropriate cross-compiler from NI and a few utility programs to aid in the deployment process. First, download the correct cross-compiler:
+To build MEL for National Instruments embedded devices running real-time Linux, you will need the appropriate cross-compiler from NI and a few utility programs to aid in the deployment process. First, download the correct cross-compiler:
 
 Host System | NI RLT x64 (cRIO) | NI RLT ARM (myRIO)
 :---:|:---:|:---:
