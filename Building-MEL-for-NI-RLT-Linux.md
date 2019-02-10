@@ -56,14 +56,14 @@ Once CMake has completed, the build folder will be populated with all of the nec
 
 ## Building
 
-Compiling with `Make` or `Ninja` is super simple. In the same terminal as before just call:
+Compiling with `Ninja` is super simple. In the same terminal as before just call:
 
 ```shell
-> make
-```
-or
-```shell
 > ninja
+```
+or if you are using `Make`:
+```shell
+> make
 ```
 The MEL library binary will be compiled to `MEL/build/libMEL.so` and example binaries will be compiled to `MEL/build/examples/`.
 
