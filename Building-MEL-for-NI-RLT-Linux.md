@@ -78,11 +78,9 @@ You should now be able to see the folders and files on the device in the right h
 
 [[images/winscp_files.png|height = 400px]]
 
-Navigate to `/home/[username]/` and create a folder names `MEL` and two sub-folders `examples` and `lib`.
+Copy the built `libMEL.so` from the host to `/usr/local/lib`. This will make it globabally accessible by all MEL based programs.
 
-[[images/winscp_mel.PNG|height = 100px]]
-
-Copy the built `libMEL.so` from the host to `/usr/local/lib` and each example binary to `/home/[username]/MEL/examples`.
+Navigate to `/home/[username]/` and create a folder named `MEL` and wsub-folder `examples`, then over each example binary.
 
 
 
