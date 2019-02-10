@@ -82,7 +82,7 @@ Navigate to `/home/[username]/` and create a folder names `MEL` and two sub-fold
 
 [[images/winscp_mel.PNG|height = 100px]]
 
-Copy the built `libMEL.so` from the host to `/home/[username]/MEL/lib` and each example binary to `/home/[username]/MEL/examples`.
+Copy the built `libMEL.so` from the host to `/usr/local/lib` and each example binary to `/home/[username]/MEL/examples`.
 
 
 
