@@ -6,7 +6,7 @@ This guide will show you how to setup and use [Sublime Text](https://www.sublime
 
 ## Requirements
 
-One of the Sublime plugins we will use (EasyClangComplete) requires we have [Clang](https://clang.llvm.org/) installed. Download and install the correct pre-built binary for your computer from [here](http://releases.llvm.org/download.html). Make sure you select the option to `Add LLVM to the system PATH for all users`. All other options can be left at their defaults.
+Two of the Sublime plugins we will use (EasyClangComplete and ClangFormat) requires we have [Clang](https://clang.llvm.org/) installed. Download and install the correct pre-built binary for your computer from [here](http://releases.llvm.org/download.html). Make sure you select the option to `Add LLVM to the system PATH for all users`. All other options can be left at their defaults.
 
 ## Sublime Installation
 
@@ -29,5 +29,5 @@ Install the following Sublime packages. You can read about each plugin by follow
 - [DoxyDoxygen](https://packagecontrol.io/packages/DoxyDoxygen)
 - [EasyClangComplete](https://packagecontrol.io/packages/EasyClangComplete)
 
-The main component here is EasyClangComplete. It automatically parses your CMakeLists.txt and then feeds Sublime with the information necessary to show linting and error information, auto completions, and more. Full documentation can be found [here](https://niosus.github.io/EasyClangComplete/).
+The main component here is EasyClangComplete. It automatically parses your project's top-level `CMakeLists.txt` and then feeds Sublime with the information necessary to show linting and error information, auto completions, comment documentation, and more. Full documentation can be found [here](https://niosus.github.io/EasyClangComplete/).
 
