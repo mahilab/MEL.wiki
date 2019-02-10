@@ -21,7 +21,6 @@ Install the following Sublime packages. You can read about each plugin by follow
 - [SyncedSideBar](https://packagecontrol.io/packages/SyncedSideBar)
 - [BracketHighlighter](https://packagecontrol.io/packages/BracketHighlighter)
 - [SFTP](https://packagecontrol.io/packages/SFTP)
-- [Markdown Preview](https://packagecontrol.io/packages/Markdown%20Preview)
 - [Git](https://packagecontrol.io/packages/Git)
 - [GitGutter](https://packagecontrol.io/packages/GitGutter)
 - [C++11](https://packagecontrol.io/packages/C%2B%2B11)
