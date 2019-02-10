@@ -101,7 +101,7 @@ Open `PuTTY`. Enter your devices IP address and select `Open`. If you prompted t
 
 In the `PuTTY` terminal, enter your device login information (e.g. `admin`, blank password).
 
-[[images/putty_terminal.png|height = 400px]]
+[[images/putty_terminal.png|height = 200px]]
 
 Run the following commands:
 
@@ -111,7 +111,7 @@ Run the following commands:
 > ./hello_world     # runs MEL hello_world example, prints "Hello, World!"
 ```
 
-> **Note:** If you get error message `./hello_world: error while loading shared libraries: libMEL.so: cannot open shar                              ed object file: No such file or directory` then you either forgot to copy over the `libMEL.so` binary in the previous section and/or forgot to reboot your device.
+> **Note:** If you get error message `./hello_world: error while loading shared libraries: libMEL.so: cannot open shared object file: No such file or directory` then you either forgot to copy over the `libMEL.so` binary in the previous section and/or forgot to reboot your device.
 
 
 
