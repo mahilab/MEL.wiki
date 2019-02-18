@@ -2,7 +2,7 @@ Now you have the MEL library built, it's time to create your own project which u
 
 ```shell
 my_project            # top level of your project
-├── bin               # conventionally where compiled binaries (applications) go
+├── bin               # conventionally where your compiled binaries (.exe) go
 ├── build             # conventionally where building occurs
 ├── include           # where your header files live
     ├── MyClass.hpp
