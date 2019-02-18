@@ -64,19 +64,23 @@ Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder
 
 > **Note:** For myRIO, you must also copy the default FPGA personality bitfile to the correct location on the device. Upload [NiFpga_MyRio1900Fpga60.lvbitx](https://github.com/mahilab/MEL/tree/master/src/MEL/Daq/NI/myRIO/Detail/MyRioFpga60) to `/var/local/natinst/bitfiles/`.
 
-Finally, restart the device so that `libMEL.so` will be loaded on boot.
-
 ## Running the Examples
 
-Open `PuTTY`. Enter your devices IP address and select `Open`. If you prompted to trust the device, select `Yes`.
+First, restart the device so that `libMEL.so` will be loaded on boot.
 
-[[images/putty_login.png|height = 400px]]
+Like SFTP, you should have an SSH client available through your command prompt (if you don't, you can download and install [PuTTY](https://www.putty.org/) instead). 
 
-In the `PuTTY` terminal, enter your device login information (e.g. `admin`, blank password).
+```shell
+> ssh admin@172.22.11.2 # username@address
+NI Linux Real-Time (run mode)
 
-[[images/putty_terminal.png|height = 200px]]
+Log in with your NI-Auth credentials.
 
-Run the following commands:
+Password: # enter your password when prompted
+Last login: Thu Feb 17 02:12:03 2019 from 172.22.11.1
+```
+
+You are now logged into the device, and can proceed to run the examples:
 
 ```shell
 > cd ~/MEL/examples # change location to MEL examples directory
@@ -84,7 +88,8 @@ Run the following commands:
 > ./hello_world     # runs MEL hello_world example, prints "Hello, World!"
 ```
 
+Proceed to run any other examples you wish.
+
 > **Note:** If you get error message `./hello_world: error while loading shared libraries: libMEL.so: cannot open shared object file: No such file or directory` then you either forgot to copy over the `libMEL.so` binary in the previous section and/or forgot to reboot your device.
 
-Proceed to run any other examples you wish.
 
