@@ -5,14 +5,14 @@ This wiki will walk you through everything you need to know about setting up, bu
 ## Quanser DAQ Users (Q2-USB, Q8-USB, QPID)
 1. [[Getting Started|Getting Started]]
 2. [[Building MEL|Building MEL for Quanser]]
-3. [[Creating MEL Projects|MEL Projects]]
+3. [[Creating MEL Projects|Creating MEL Projects]]
 
 ## myRIO Users
 1. [[Getting Started|Getting Started]]
 2. [[Installing myRIO Software|Installing myRIO Software]]
 3. [[Building MEL|Building MEL for NI Linux Real-Time]]
 4. [[Working over SSH & SFTP|Working with NI LRT over SSH and SFTP]]
-5. [[Creating MEL Projects|MEL Projects]]
+5. [[Creating MEL Projects|Creating MEL Projects]]
 
 ## MELScope
 1. [[Getting Started|MELScope]]
