@@ -42,6 +42,9 @@ sftp> chmod 777 ./*   # elevate permissions on all examples
 
 ## Transferring Binaries (WinSCP Method)
 
+<details>
+  <summary>Click to Expand</summary>
+
 Another option for transfering files is to use a GUI SFTP client like [WinSCP](https://winscp.net/eng/index.php). Open WinSCP and login into the device over SSH:
 
 [[images/winscp_login.png|height = 400px]]
@@ -63,6 +66,8 @@ Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder
 [[images/winscp_examples.png|height = 400px]]
 
 > **Note:** For myRIO, you must also copy the default FPGA personality bitfile to the correct location on the device. Upload [NiFpga_MyRio1900Fpga60.lvbitx](https://github.com/mahilab/MEL/tree/master/src/MEL/Daq/NI/myRIO/Detail/MyRioFpga60) to `/var/local/natinst/bitfiles/`.
+
+</details>
 
 ## Running the Examples
 
