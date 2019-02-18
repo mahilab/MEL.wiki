@@ -58,3 +58,5 @@ The other option is to just open the generated `MEL.sln` file located in the `ME
 In either case, the MEL library binary will be compiled to `MEL/build/Release/MEL.dll` and example binaries will be compiled to `MEL/build/examples/Release/*.exe`. To run examples, you will need to ensure that the examples can access `MEL.dll`. The easiest way to do this is to move `MEL.dll` to the same location as the example binaries. A more permanent solution is to add `MEL.dll` to the globally visible location `C:/Windows/System32` and [register it](https://stackoverflow.com/questions/4897685/how-do-i-register-a-dll-file-on-windows-7-64-bit).
 
 >**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.lib` will be moved to `MEL/lib/` and `MEL.dll` and example/test applications will be moved to `MEL/bin` after compilation. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
+
+### Next: [[Creating MEL Projects|Creating MEL Projects]]
