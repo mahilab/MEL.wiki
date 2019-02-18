@@ -1,6 +1,5 @@
-## With CMake
+Now you have the MEL library built, it's time to create your own project which uses it. Since you already have CMake installed, here's a typical C++ folder structure and `CMakeLists.txt` you can use as the basis for your own projects:
 
-Since you already have CMake installed, here's a typical C++ project folder structure and `CMakeLists.txt` to get you started:
 ```shell
 my_project            # top level of your project
 ├── bin               # conventionally where compiled binaries (applications) go
