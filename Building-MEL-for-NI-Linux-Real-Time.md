@@ -31,13 +31,13 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now you must choose the generator and options you wish CMake to use. Consult the [[Getting Started|Getting Started]] page for details. For example, if you're targeting myRIO and plan to use the Ninja generator:
+Now we call CMake to generate our build files. We must tell CMake that we wish to use a NI cross compiler. We do this setting the variable `CMAKE_TOOLCHAIN_FILE` to one of the [two provided by MEL](https://github.com/mahilab/MEL/tree/master/cmake). For example, if you're targeting myRIO (NI LRT ARM) and plan to use the Ninja generator:
 
 ```shell
-> cmake .. -G "Ninja" -DNI_ARM=ON -DEXAMPLES=ON
+> cmake .. -G Ninja -DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake" -DEXAMPLES=ON 
 ```
 
-Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on.
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, `-DCMAKE_TOOLCHAIN_FILE="..."` sets the toolchain file, and `-D[OPT]=ON` turns the specified option on. Consult the [[Getting Started|Getting Started]] page to see what other general options are available.
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
@@ -52,4 +52,4 @@ or if you are using `Make`:
 ```shell
 > make
 ```
-The MEL library binary will be compiled to `MEL/build/libMEL.so` and example binaries will be compiled to `MEL/build/examples/`.
+The MEL library binary will be compiled to `MEL/build/libMEL.so` and example binaries will be compiled to `MEL/build/examples/`. That's it!
