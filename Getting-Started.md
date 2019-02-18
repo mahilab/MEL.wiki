@@ -35,7 +35,7 @@ MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the au
 Detailed guides for using CMake to generate build files for you hardware can be found at the following links:
 
 - [[Building MEL for Quanser (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
-- [[Building MEL for NI LRT Linux (myRIO, cRIO)|Building MEL for NI LRT Linux]]
+- [[Building MEL for NI LRT Linux (myRIO, cRIO)|Building MEL for NI Linux Real-Time]]
 
 In addition to hardware specifics, there are a few generic options you may wish to keep in mind:
 
