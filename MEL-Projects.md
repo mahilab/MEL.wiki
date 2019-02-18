@@ -51,6 +51,9 @@ That's it! Now you can proceed to compile your project with the appropriate soft
 
 ### With Visual Studio (Manual Setup)
 
+<details>
+  <summary>Click to Expand</summary>
+
 > **Wait!:** Why aren't you just using the CMake template above?! CMake will automatically generate Visual Studio .sln solution files for you, sparing you of the tedious steps that follow. Once CMake generates the .sln file, you can use the Visual Studio IDE as you normally would.
 
 First create a new Visual Studio solution and project. Go to ``File > New > Project``. Choose **Win32 Console Application**  and give your Project and Solution a name. In the following wizard, uncheck **Precompiled Headers** (unless you know what they are and want to use them).
@@ -71,3 +74,5 @@ where {config} is either Release or Debug. Note that if you built both configura
 You should now be ready start your project. Make sure you are in the correct Configuration/Platform before you build your project. Finally, ensure that **`MEL.dll` will be visible by your executable by copying it to the location Visual Studio outputs your `.exe` upon build completion**.
 
 > **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (append MEL_STATIC; to Configuration Properties > C/C++ > Preprocessor > Preprocessor Definitions). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
+
+</detail>
