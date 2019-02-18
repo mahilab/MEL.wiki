@@ -1,4 +1,4 @@
->**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository.
+>**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository (see [[Getting Started|Getting Started]]).
 
 ## Required Setup and Installation
 
