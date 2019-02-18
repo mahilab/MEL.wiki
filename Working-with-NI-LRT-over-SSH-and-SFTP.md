@@ -19,9 +19,15 @@ NI Linux Real-Time (run mode)
 Log in with your NI-Auth credentials.
 
 Password: # enter your password when prompted
-Connected to admin@1172.22.11.2.
+Connected to admin@172.22.11.2.
 ```
 You should now be logged into the device over SFTP. You may wish to familiarize yourself with the [available commands](https://kb.iu.edu/d/akqg) before continuing.
+
+```shell
+sftp> cd /usr/local/lib   # change remote directory
+sftp> put libMEL.so       # transfer MEL library
+sftp> chmod 777 libMEL.so # elevate to all permissions mode 
+```
 
 ## Transferring Binaries (WinSCP Method)
 
