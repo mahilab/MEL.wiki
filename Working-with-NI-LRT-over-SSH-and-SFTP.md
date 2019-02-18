@@ -84,7 +84,6 @@ You are now logged into the device, and can proceed to run the examples:
 
 ```shell
 > cd ~/examples # change location to MEL examples directory
-> ls            # list all files located in directory
 > ./hello_world # runs MEL hello_world example, prints "Hello, World!"
 Hello, World!
 ```
