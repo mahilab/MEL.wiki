@@ -35,7 +35,7 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now we call CMake to generate our build files. You must pass the `-DQUANSER=ON` option to tell CMake tool link MEL to the HIL SDK. More than likely you will want to use the following command:
+Now we call CMake to generate our build files. You must pass the `-DQUANSER=ON` option to tell CMake to link MEL to the HIL SDK. More than likely you will want to use the following command:
 
 ```shell
 > cmake .. -G "Visual Studio 15 2017 Win64" -DQUANSER=ON -DEXAMPLES=ON
@@ -47,14 +47,14 @@ Once CMake has completed, the build folder will be populated with all of the nec
 
 ## Building
 
-There a couple options here. The easiest is to let CMake's `build` command do all the hard work. In the same terminal as before:
+There are a couple of options here. The easiest is to let CMake's `build` command do all the hard work. In the same terminal as before:
 ```shell
 > cmake --build . --config Release
 ```
-Under the hood, this calls the MSVC compiler to build MEL in the `Release` configuration. You could also use `Debug` here as well if you want that configuration instead.
+Under the hood, this calls the MSVC compiler to build MEL in the `Release` configuration. You could also use `Debug` here as well if you wanted to use that configuration instead.
 
-The other option is to just open the generated `MEL.sln` file, where you can use Visual Studio's GUI interface to build MEL.
+The other option is to just open the generated `MEL.sln` file located in the `MEL/build` folder, with which you can use Visual Studio's GUI interface to build MEL. You can find multiple tutorials for using Visual Studio online.
 
-In either case, the MEL library binary will be compiled to `MEL/build/Release/MEL.dll` and example binaries will be compiled to `MEL/build/examples/Release/`. To run examples, you will need to ensure that the examples can access `MEL.dll`. The easiest way to do this is to move `MEL.dll` to the same location as the example binaries. A more permanent solution is to add `MEL.dll` to a globally accessible location such as `C:/Windows/System32`.
+In either case, the MEL library binary will be compiled to `MEL/build/Release/MEL.dll` and example binaries will be compiled to `MEL/build/examples/Release/*.exe`. To run examples, you will need to ensure that the examples can access `MEL.dll`. The easiest way to do this is to move `MEL.dll` to the same location as the example binaries. A more permanent solution is to add `MEL.dll` to the globally visible location `C:/Windows/System32` and [register it](https://stackoverflow.com/questions/4897685/how-do-i-register-a-dll-file-on-windows-7-64-bit).
 
 >**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.lib` will be moved to `MEL/lib/` and `MEL.dll` and example/test applications will be moved to `MEL/bin` after compilation. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
