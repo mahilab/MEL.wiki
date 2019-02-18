@@ -1,6 +1,4 @@
-## Creating Projects for MEL
-
-### With CMake
+## With CMake
 
 Since you already have CMake installed, here's a typical C++ project folder structure and `CMakeLists.txt` to get you started:
 ```shell
@@ -50,7 +48,7 @@ cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
 
 That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler/generator that compiled MEL and **`MEL.dll or libMEL.so` should be visible by your application if you built MEL as a dynamic library**.
 
-### Manual Visual Studio Setup (Windows Only)
+## Manual Visual Studio Setup (Windows Only)
 
 <details>
   <summary>Click to Expand</summary>
