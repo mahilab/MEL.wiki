@@ -50,6 +50,8 @@ That's it! Now you can proceed to compile your project with the appropriate soft
 
 ### Next: [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
+<!---
+
 ## Manual Visual Studio Setup (Windows Only)
 
 <details>
@@ -77,3 +79,5 @@ You should now be ready start your project. Make sure you are in the correct Con
 > **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (append MEL_STATIC; to Configuration Properties > C/C++ > Preprocessor > Preprocessor Definitions). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
 
 </detail>
+
+-->
