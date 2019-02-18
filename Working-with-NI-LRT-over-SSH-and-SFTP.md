@@ -10,6 +10,19 @@ Ensure your host PC and NI device are on the same local network. This can be acc
 
 You should more than likely already have a SFTP client available through your command line interface (git installations are bundled with one, and Windows 10 now has SFTP build in). 
 
+Picking back up in the same terminal as before (you should be in `MEL/build/`):
+
+```shell
+> sftp admin@172.22.11.2 # username@address
+NI Linux Real-Time (run mode)
+
+Log in with your NI-Auth credentials.
+
+Password: # enter your password when prompted
+Connected to admin@1172.22.11.2.
+```
+You should now be logged into the device over SFTP. You may wish to familiarize yourself with the [available commands](https://kb.iu.edu/d/akqg) before continuing.
+
 ## Transferring Binaries (WinSCP Method)
 
 Open WinSCP and login into the device over SSH:
