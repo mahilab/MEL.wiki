@@ -35,13 +35,13 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now you must choose the generator and options you wish CMake to use. Consult the [[Getting Started|Getting Started]] page for details. More than likely you will want to use CMake with the following options:
+Now we call CMake to generate our build files. More than likely you will want to use the following options:
 
 ```shell
 > cmake .. -G "Visual Studio 15 2017 Win64" -DQUANSER=ON -DEXAMPLES=ON
 ```
 
-Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on.
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on. Consult the [[Getting Started|Getting Started]] page to see what other general CMake options are available. 
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
@@ -57,4 +57,4 @@ The other option is to just open the generated `MEL.sln` file, where you can use
 
 In either case, the MEL library binary will be compiled to `MEL/build/Release/MEL.dll` and example binaries will be compiled to `MEL/build/examples/Release/`. To run examples, you will need to ensure that the examples can access `MEL.dll`. The easiest way to do this is to move `MEL.dll` to the same location as the example binaries. A more permanent solution is to add `MEL.dll` to a globally accessible location such as `C:/Windows/System32`.
 
->**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.lib` or `MEL.so` will be moved to `MEL/lib/` and `MEL.dll` and example/test applications will be moved to `MEL/bin` after compilation. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
+>**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.lib` will be moved to `MEL/lib/` and `MEL.dll` and example/test applications will be moved to `MEL/bin` after compilation. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
