@@ -33,7 +33,9 @@ This installs MEL into a location that will be globally visible by all your appl
 
 ```shell
 sftp> cd /home/admin  # change to remote home directory (replace admin if needed)
-sftp> mkdir examples  # make remote directory for examples
+sftp> mkdir MEL       # make remote directory
+sftp> cd MEL          # change remote directory
+sftp> mkdir examples  # make remote directory
 sftp> cd examples     # change remote directory
 sftp> lcd examples    # change local directory
 sftp> put ./*         # transfers all examples
@@ -99,11 +101,11 @@ Password: # enter your password when prompted
 Last login: Thu Feb 17 02:12:03 2019 from 172.22.11.1
 ```
 
-You are now logged into the device, and can proceed to run the examples:
+You are now logged into the device and can run the examples:
 
 ```shell
-> cd ~/examples # change location to MEL examples directory
-> ./hello_world # runs MEL hello_world example, prints "Hello, World!"
+> cd ~/MEL/examples # change location to MEL examples directory
+> ./hello_world     # runs MEL hello_world example, prints "Hello, World!"
 Hello, World!
 ```
 
