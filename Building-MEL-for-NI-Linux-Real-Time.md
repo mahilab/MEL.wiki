@@ -31,7 +31,7 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now we call CMake to generate our build files. We must tell CMake that we wish to use a NI cross compiler. We do this setting the variable `CMAKE_TOOLCHAIN_FILE` to one of the [two provided by MEL](https://github.com/mahilab/MEL/tree/master/cmake). For example, if you're targeting myRIO (NI LRT ARM) and plan to use the Ninja generator:
+Now we call CMake to generate our build files. We must tell CMake that we wish to use a NI cross compiler. We do this by defining the variable `CMAKE_TOOLCHAIN_FILE` to one of the [two shipped with MEL](https://github.com/mahilab/MEL/tree/master/cmake). For example, if you're targeting myRIO (NI LRT ARM) and plan to use the Ninja generator:
 
 ```shell
 > cmake .. -G Ninja -DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake" -DEXAMPLES=ON 
