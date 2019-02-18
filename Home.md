@@ -11,7 +11,8 @@ This wiki will walk you through everything you need to know about setting up, bu
 1. [[Getting Started|Getting Started]]
 2. [[Installing myRIO Software|Installing myRIO Software]]
 3. [[Building MEL|Building MEL for NI Linux Real-Time]]
-4. [[Creating MEL Projects|MEL Projects]]
+4. [[Working over SSH & SFTP|Working with NI LRT over SSH and SFTP]]
+5. [[Creating MEL Projects|MEL Projects]]
 
 ## MELScope
 1. [[Getting Started|MELScope]]
