@@ -37,7 +37,7 @@ You can save yourself some time by downloading the provided [project template](h
 
 > **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
 
-Finally, to build your project open a command prompt at the top level of your project directory and run:
+To generate your project build files, open a command prompt at the top level of your project directory and run:
 ```shell
 cd build                         # change directory to ./build
 cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
