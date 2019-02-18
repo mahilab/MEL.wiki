@@ -1,6 +1,6 @@
 ## Welcome
 
-This wiki will walk you through everything you need to know about setting up, building, and using **MEL**. It has been intentionally written for MEL's target audience of academics who may be unfamiliar with C++, building from source, cross-compilers, git, etc. The guide assumes a Windows development environment, but the steps should more or less translate to other platforms without much hassle.
+This wiki will walk you through everything you need to know about setting up, building, and using **MEL**. It has been intentionally written for those who may be unfamiliar with C++, building from source, cross-compilers, git, etc. The guide assumes a Windows development environment, but the steps should more or less translate to other platforms without much hassle.
 
 ## Quanser DAQ Users (Q2-USB, Q8-USB, QPID)
 1. [[Getting Started|Getting Started]]
