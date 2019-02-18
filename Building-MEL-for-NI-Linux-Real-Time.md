@@ -21,14 +21,6 @@ You will also need a CMake compatible build system for the GNU-based cross compi
 
 You can save `ninja.exe` wherever you like (e.g. `C:/bin/`), just make sure its location is [added](https://www.google.com/search?q=add+variable+to+path&rlz=1C1GCEV_enUS835US835&oq=add+vari&aqs=chrome.2.69i57j0l5.4384j0j7&sourceid=chrome&ie=UTF-8) to the `PATH` system variable and that it can be executed from your command prompt/terminal.
 
-Finally, you will need SFTP and SSH clients for your host platform. The SFTP client will allow you to transfer binaries and files from the host to the NI target, while the SSH client will allow you to open a terminal into the target from the host. On Windows, the two best options are [WinSCP](https://winscp.net) for SFTP and [PuTTY](https://www.putty.org/) for SSH:
-
-**WinSCP** - [Download](https://winscp.net/eng/download.php)
-
-**PuTTY** - [Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-
-Install both programs using the provided installers and default options.
-
 ### Generating Build Files with CMake
 
 Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the following commands:
