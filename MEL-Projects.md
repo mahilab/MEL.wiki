@@ -36,9 +36,9 @@ add_executable(MyApp include/MyClass.hpp src/MyClass.cpp src/main.cpp)
 # link MEL
 target_link_libraries(MyApp MEL)
 ```
-You can save yourself some time by downloading the provided [project template](https://github.com/epezent/MEL/tree/master/util/template). 
+You can save yourself some time by downloading the provided [project template](https://github.com/mahilab/MEL/tree/master/template). 
 
-> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), you must enable the cross-compiler in CMakeLists.txt *before creating your project*. The steps for doing this are provided in the [project template](https://github.com/mahilab/MEL/tree/master/util/template). 
+> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), you must enable the cross-compiler in CMakeLists.txt *before creating your project*. The steps for doing this are provided in the [project template](https://github.com/mahilab/MEL/tree/master/template). 
 
 > **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
 
