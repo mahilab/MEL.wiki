@@ -30,12 +30,12 @@ git will download a local copy of all of MEL's source code to your computer. Cha
 
 ## What is CMake?
 
-MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things, such as a Make `makefile`, a Ninja `build.ninja` file, or a Visual Studio `.sln` solution file. Which type of build files are generated depends on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with MSVC, so we use CMake to generate a Visual Studio solution from MEL's source files. Likewise, when using NI RT Linux hardware, MEL must be compiled using NI's GNU-based cross-compiler which cannot be built with Visual Studio, so we use tools like Ninja or Make. Note that the logic and options CMake uses to generate build files are all located in a single file in MEL's root called `CMakeLists.txt`. You shouldn't ever need to modify this file directly.
+MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things, such as a Make `makefile`, a Ninja `build.ninja` file, or a Visual Studio `.sln` solution file. Which type of build files are generated depends on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with MSVC, so we use CMake to generate a Visual Studio solution from MEL's source files. Likewise, when using NI Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which cannot be built with Visual Studio, so we use tools like Ninja or Make. Note that the logic and options CMake uses to generate build files are all located in a single file in MEL's root called `CMakeLists.txt`. You shouldn't ever need to modify this file directly.
 
 Detailed guides for using CMake to generate build files for you hardware can be found at the following links:
 
 - [[Building MEL for Quanser (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
-- [[Building MEL for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
+- [[Building MEL for NI LRT Linux (myRIO, cRIO)|Building MEL for NI LRT Linux]]
 
 In addition to hardware specifics, there are a few generic options you may wish to keep in mind:
 
