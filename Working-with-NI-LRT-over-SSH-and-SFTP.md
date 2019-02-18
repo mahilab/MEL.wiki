@@ -113,4 +113,4 @@ Proceed to run any other examples you wish.
 
 > **Note:** If you get error message `./hello_world: error while loading shared libraries: libMEL.so: cannot open shared object file: No such file or directory` then you either forgot to copy over the `libMEL.so` binary in the previous section and/or forgot to reboot your device.
 
-
+### Next: [[Creating MEL Projects|Creating MEL Projects]]
