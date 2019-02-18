@@ -1,10 +1,16 @@
-##
+Since the NI LRT device is a remote system, we will interact with it over the Secure Shell (SSH) protocol. We will also transfer binaries and other files to it using the SSH File Transfer Protocol (SFTP). To get started, you must first determine the network IP address of your NI LRT device.
 
-## Transferring Binaries
-
-Ensure your host PC and NI device are on the same local network. This can be accomplished by connecting via Ethernet, USB (emulated Ethernet) or over WiFi depending on the device. Open NI Measurement and Automation Explorer (MAX), find your device under `Remote Systems`, and obtain your devices IP address.
+Ensure your host PC and NI device are on the same local network. This can be accomplished by connecting via Ethernet, WiFi, or USB (which will appear as emulated Ethernet). Open NI Measurement and Automation Explorer (MAX), find your device under `Remote Systems`, and obtain your devices IP address.
 
 [[images/ni_max.PNG|height = 400px]]
+
+> **Note:** If you connected your device over USB, NI software will establish an emulated Ethernet connection between your PC and the device. The host address is always 172.22.11.1, and remote device IP is usually 172.22.11.2. However, last digit may be different if you have multiple NI LRT devices connected.
+
+## Transferring Binaries (SFTP Command Line Method)
+
+You should more than likely already have a SFTP client available through your command line interface (git installations are bundled with one, and Windows 10 now has SFTP build in). 
+
+## Transferring Binaries (WinSCP Method)
 
 Open WinSCP and login into the device over SSH:
 
