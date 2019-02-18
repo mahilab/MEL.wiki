@@ -29,9 +29,20 @@ sftp> put libMEL.so       # transfer MEL library
 sftp> chmod 777 libMEL.so # elevate to all permissions mode 
 ```
 
+This installs MEL into a location that will be globally visible by all your applications. Now we can transfer the examples:
+
+```shell
+sftp> cd /home/admin  # change to remote home directory (replace admin if needed)
+sftp> mkdir examples  # make remote directory for examples
+sftp> cd examples     # change remote directory
+sftp> lcd examples    # change local directory
+sftp> put ./*         # transfers all examples
+sftp> chmod 777 ./*   # elevate permissions on all examples
+```
+
 ## Transferring Binaries (WinSCP Method)
 
-Open WinSCP and login into the device over SSH:
+Another option for transfering files is to use a GUI SFTP client like [WinSCP](https://winscp.net/eng/index.php). Open WinSCP and login into the device over SSH:
 
 [[images/winscp_login.png|height = 400px]]
 
