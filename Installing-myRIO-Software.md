@@ -22,3 +22,5 @@ Back in MAX, under `Startup Settings` select `Enable Secure Shell Server (sshd)`
 
 
 You may wish to update the device time on the `Time Settings` tab found near the bottom of MAX. Finally, click the `Save` icon at the top of MAX. The device will reboot.
+
+### Next: [[Building MEL for NI Linux Real Time|Building MEL for NI Linux Real Time]]
