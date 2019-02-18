@@ -4,7 +4,7 @@ To get started, you will need to download two common utility programs:
 - [git](https://git-scm.com/downloads) - command line source control and interface to GitHub so we can download and keep up-to-date with MEL's source code
 - [CMake](https://cmake.org/download) - command line tool to generate platform, compiler, and hardware specific build files or workspaces from MEL's source code
 
-When installing **git**, all options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a terminal anywhere and attempting to run them:
+When installing **git**, all options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a terminal (e.g. PowerShell or Command Prompt) anywhere and attempting to run them:
 
 ```shell
 > git
@@ -30,7 +30,7 @@ git will download a local copy of all of MEL's source code to your computer. Cha
 
 ## What is CMake?
 
-MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things, such as a Make `makefile`, a Ninja `build.ninja` file, or a Visual Studio `.sln` solution file. Which type of build files are generated depends on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with MSVC, so we use CMake to generate a Visual Studio solution from MEL's source files. Likewise, when using NI Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which cannot be built with Visual Studio, so we use tools like Ninja or Make. Note that the logic and options CMake uses to generate build files are all located in a single file in MEL's root called `CMakeLists.txt`. You shouldn't ever need to modify this file directly.
+MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things, such as a Make `makefile`, a Ninja `build.ninja` file, or a Visual Studio `.sln` solution file. Which type of build files are generated depends on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with MSVC, so we use CMake to generate a Visual Studio solution from MEL's source files. Likewise, when using NI Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which cannot be used with Visual Studio, so we use tools like Ninja or Make. Note that the logic and options CMake uses to generate build files are all located in a single file in MEL's root called `CMakeLists.txt`. You shouldn't ever need to modify this file directly.
 
 Detailed guides for using CMake to generate build files for you hardware can be found at the following links:
 
