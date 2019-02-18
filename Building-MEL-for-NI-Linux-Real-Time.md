@@ -1,22 +1,19 @@
 >**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository (see [[Getting Started|Getting Started]]). It also assumes you have installed the appropriate device drivers and software from National Instruments (see [[myRIO|Installing myRIO Software]]).
 
->**Note for DAQ Users:** Using MEL with National Instruments embedded devices running real-time Linux (RLT) is slightly different than with plug-and-play DAQs like Quanser's Q8-USB or NI's own DAQmx devices. Where as with those devices code is compiled for and run on a host PC like Windows, the code you write for NI RLT devices is actually run on the device itself. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's provided *cross compiler*. This binary is not executed on the *host*, but is instead transfered to the *target* NI device where finally it can be executed.
+>**Note for DAQ Users:** Using MEL with National Instruments embedded devices running Linux Real-Time (LRT) is slightly different than with plug-and-play DAQs like Quanser's Q8-USB or NI's own DAQmx devices. Where as with those devices code is compiled for and run on a host PC like Windows, the code you write for NI LRT devices is actually run on the device itself. In a nutshell, code is written on a *host* development computer (Windows or Linux) and then compiled to a binary library or executable using NI's provided *cross compiler*. This binary is not executed on the *host*, but is instead transfered to the *target* NI device where finally it can be executed.
 
 ### Required Setup and Installation
 
 To build MEL for National Instruments embedded devices running real-time Linux, you will need the appropriate cross-compiler from NI and a few utility programs to aid in the deployment process. First, download the correct cross-compiler:
 
-Host System | NI RLT x64 (cRIO) | NI RLT ARM (myRIO)
+Host System | NI LRT x64 (cRIO) | NI LRT ARM (myRIO)
 :---:|:---:|:---:
 Windows | [Download](http://www.ni.com/download/labview-real-time-module-2018/7810/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7813/en/)
 Linux | [Download](http://www.ni.com/download/labview-real-time-module-2018/7811/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7812/en/)
 
-You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents of the `.tar.xz`. MEL expects the compilers to be saved in `C:/dev/nirlt-linux-x64` or `C:/dev/nirlt-linux-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
+You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents of the `.tar.xz`. MEL expects the compilers to be saved in `C:/dev/nilrt-x64` or `C:/dev/nilrt-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
 
 [[images/nirlt_location.png|height = 150px]]
-
-
->**Note:** If you prefer to save the compilers elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
 
 You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Ninja](https://ninja-build.org/) and [Make](https://www.gnu.org/software/make/). `Make` comes pre-installed on most Linux distros, so you should use it if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
 
