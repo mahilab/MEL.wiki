@@ -4,7 +4,7 @@ Ensure your host PC and NI device are on the same local network. This can be acc
 
 [[images/ni_max.PNG|height = 400px]]
 
-> **Note:** If you connected your device over USB, NI software will establish an emulated Ethernet connection between your PC and the device. The host address is always 172.22.11.1, and remote device IP is usually 172.22.11.2. However, last digit may be different if you have multiple NI LRT devices connected.
+> **Note:** If you connected your device over USB, NI software will establish an emulated Ethernet connection between your PC and the device. The host address is always 172.22.11.1, and remote device IP is usually 172.22.11.2.
 
 ## Transferring Binaries (SFTP Command Line Method)
 
