@@ -6,6 +6,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 1. [[Getting Started|Getting Started]]
 2. [[Building MEL|Building MEL for Quanser]]
 3. [[Creating MEL Projects|Creating MEL Projects]]
+4. [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
 ## myRIO Users
 1. [[Getting Started|Getting Started]]
@@ -13,6 +14,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 3. [[Building MEL|Building MEL for NI Linux Real-Time]]
 4. [[Working over SSH & SFTP|Working with NI LRT over SSH and SFTP]]
 5. [[Creating MEL Projects|Creating MEL Projects]]
+6. [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
 ## MELScope
 1. [[Getting Started|MELScope]]
