@@ -83,9 +83,10 @@ Last login: Thu Feb 17 02:12:03 2019 from 172.22.11.1
 You are now logged into the device, and can proceed to run the examples:
 
 ```shell
-> cd ~/MEL/examples # change location to MEL examples directory
-> ls                # list all files located in directory
-> ./hello_world     # runs MEL hello_world example, prints "Hello, World!"
+> cd ~/examples # change location to MEL examples directory
+> ls            # list all files located in directory
+> ./hello_world # runs MEL hello_world example, prints "Hello, World!"
+Hello, World!
 ```
 
 Proceed to run any other examples you wish.
