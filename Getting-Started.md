@@ -20,7 +20,7 @@ C:\Program Files\CMake\bin
 
 ## Cloning MEL with Git
 
-The first step to using MEL is, of course, downloading all of it's source material. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/git/`) and run the following `git` command:
+The first step to using MEL is, of course, downloading all of it's source material. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following `git` command:
 
 ```shell
 > git clone https://github.com/mahilab/MEL # make local copy of MEL repository
