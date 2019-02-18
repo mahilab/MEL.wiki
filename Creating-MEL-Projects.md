@@ -48,6 +48,8 @@ cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
 
 That's it! Now you can proceed to compile your project with the appropriate software. Remember, you should use the same compiler/generator that compiled MEL and **`MEL.dll or libMEL.so` should be visible by your application if you built MEL as a dynamic library**.
 
+### Next: [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
+
 ## Manual Visual Studio Setup (Windows Only)
 
 <details>
