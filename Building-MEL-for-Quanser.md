@@ -35,7 +35,7 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 ```
 > **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
-Now we call CMake to generate our build files. More than likely you will want to use the following options:
+Now we call CMake to generate our build files. You must pass the `-DQUANSER=ON` option to tell CMake tool link MEL to the HIL SDK. More than likely you will want to use the following command:
 
 ```shell
 > cmake .. -G "Visual Studio 15 2017 Win64" -DQUANSER=ON -DEXAMPLES=ON
