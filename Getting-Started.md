@@ -32,33 +32,20 @@ git will download a local copy of all of MEL's source code to your computer. Cha
 
 MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things, such as a Make `makefile`, a Ninja `build.ninja` file, or a Visual Studio `.sln` solution file. Which type of build files are generated depends on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with MSVC, so we use CMake to generate a Visual Studio solution from MEL's source files. Likewise, when using NI RT Linux hardware, MEL must be compiled using NI's GNU-based cross-compiler which cannot be built with Visual Studio, so we use tools like Ninja or Make. Note that the logic and options CMake uses to generate build files are all located in a single file in MEL's root called `CMakeLists.txt`. You shouldn't ever need to modify this file directly.
 
-The following table informs which generator should be used depending on your target hardware and compiler:
+Detailed guides for using CMake to generate build files for you hardware can be found at the following links:
 
-|Hardware|CMake Generator|CMake Option|
-|---|---|---|
-|**QuanserDAQs**|`Visual Studio 15 2017` (Windows 32-bit) <br> `Visual Studio 15 2017 Win64` (Windows 64-bit)|`QUANSER`|
-|**NI myRIO**|`Ninja` (Windows/Linux host) <br> `MinGW Makefiles` (Windows host) <br> `Unix Makefiles` (Linux host)|`NI_ARM`|
-|**NI cRIO**|`Ninja` (Windows/Linux host) <br> `MinGW Makefiles` (Windows host) <br> `Unix Makefiles` (Linux host)|`NI_X64`|
-|**Myo**|`Visual Studio 15 2017` (Windows 32-bit) <br> `Visual Studio 15 2017 Win64` (Windows 64-bit)|`MYO`|
-|**XInput**|`Visual Studio 15 2017` (Windows 32-bit) <br> `Visual Studio 15 2017 Win64` (Windows 64-bit) <br> `Ninja` (Windows) <br> `MinGW Makefiles` (Windows) |`XINPUT`|
+- [[Building MEL for Quanser (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
+- [[Building MEL for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
 
-In addition to hardware specific options, there are a few generic options you may wish to keep in mind:
+In addition to hardware specifics, there are a few generic options you may wish to keep in mind:
 
 |CMake Option|Effect|
 |---|---|
 |`MEL_STATIC`|Builds MEL as a static library (see bottom for details)|
 |`DISABLE_LOG`|Disables MEL's built in error logging system|
 |`EXAMPLES`|Builds MEL example applications|
-|`TESTS`|Builds MEL unit tests|
 |`MOVE_BINS`|Moves compiled binaries to top level of MEL in conventional `bin` and `lib` directories|
 |`BUILD_DOC`|Builds MEL's HTML documentation ([Doxygen](http://www.stack.nl/~dimitri/doxygen/) must be installed)|
-
-
-
-Detailed guides for using CMake to generate your build files can be found at the following links:
-
-- [[Building MEL for Quanser (Q2-USB, Q8-USB, QPID)|Building MEL for Quanser]]
-- [[Building MEL for NI RLT Linux (myRIO, cRIO)|Building MEL for NI RLT Linux]]
 
 ## Dynamic vs Static Compilation
 
