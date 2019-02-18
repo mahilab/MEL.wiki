@@ -53,3 +53,5 @@ or if you are using `Make`:
 > make
 ```
 The MEL library binary will be compiled to `MEL/build/libMEL.so` and example binaries will be compiled to `MEL/build/examples/`. That's it!
+
+### Next: [[Working with NI LRT over SSH and SFTP|Working with NI LRT over SSH and SFTP]]
