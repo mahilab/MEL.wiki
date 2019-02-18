@@ -42,10 +42,13 @@ sftp> chmod 777 ./*   # elevate permissions on all examples
 
 ## Transferring Binaries (WinSCP Method)
 
+Another option for transfering files is to use a GUI SFTP client like [WinSCP](https://winscp.net/eng/index.php).
+
 <details>
   <summary>Click to Expand</summary>
 
-Another option for transfering files is to use a GUI SFTP client like [WinSCP](https://winscp.net/eng/index.php). Open WinSCP and login into the device over SSH:
+
+Open WinSCP and login into the device over SSH:
 
 [[images/winscp_login.png|height = 400px]]
 
