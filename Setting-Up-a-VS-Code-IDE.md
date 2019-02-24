@@ -44,7 +44,7 @@ The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is alrea
     - **nilrt-arm** - uses NI LRT ARM cross compiler (for myRIO users)
     - **nilrt-x64** - uses NI LRT x64 cross compiler (for cRIO users)
 - **Build** - Builds a selected target ([all] by default, but could be a single lib/exe if your project defines multiple targets)
-- **Debug** - Debugs a selected target displaying pertinent info in the Debug sidebar (you'll want to be in the Debug Variant)
+- **Debug** - Debugs a selected target displaying pertinent info in the Debug sidebar on the left (Bug Icon). You'll want to have the Debug Variant selected when debugging.
 
 The template Variants and Kits are defined in two files in the `.vscode` folder: `cmake-kits.json` and `cmake-variants.yaml`. We don't recommend you change the Kits, but feel free to expand the Variants as your CMake project options grow.
 
