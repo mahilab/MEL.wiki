@@ -40,24 +40,33 @@ Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the fol
 Now we call CMake to generate our build files. We must tell CMake that we wish to use a NI cross compiler. We do this by defining the variable `CMAKE_TOOLCHAIN_FILE` to one of the [two shipped with MEL](https://github.com/mahilab/MEL/tree/master/cmake). For example, if you're targeting myRIO (NI LRT ARM) and plan to use the Ninja generator:
 
 ```shell
-> cmake .. -G Ninja -DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake" -DEXAMPLES=ON 
+> cmake .. -G Ninja -DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake" -DMEL_EXAMPLES=ON 
 ```
 
-Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, `-DCMAKE_TOOLCHAIN_FILE="..."` sets the toolchain file, and `-D[OPT]=ON` turns the specified option on. Consult the [[Getting Started|Getting Started]] page to see what other general options are available.
+Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, `-DCMAKE_TOOLCHAIN_FILE="..."` sets the toolchain file, and `-D[OPT]=ON` turns the specified option on. MEL provides the following options when building with CMake:
+
+|CMake Option|Effect|
+|---|---|
+|`MEL_EXAMPLES`|Builds MEL example applications|
+|`MEL_DISABLE_LOG`|Disables MEL's built in error logging system|
+|`MEL_BUILD_DOC`|Builds MEL's HTML documentation ([Doxygen](http://www.stack.nl/~dimitri/doxygen/) must be installed)|
+
+The CMake output should look something like this:
+
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
+
+
 ## Building and Installing
 
-Compiling with `Ninja` is super simple. In the same terminal as before just call:
-
+In the same terminal as before:
 ```shell
-> ninja
+> cmake --build . --target install --config Release
 ```
-or if you are using `Make`:
+Under the hood, this calls Ninja and the NI cross-compiler to build MEL in the `Release` configuration. It then installs MEL's libraries, header files, and examples to your system in either `C:/Program Files/` or `C:/Program Files (x86)/`. You make also wish to build and install the `Debug` configuration as well:
 ```shell
-> make
+> cmake --build . --target install --config Debug
 ```
-The MEL library binary will be compiled to `MEL/build/libMEL.so` and example binaries will be compiled to `MEL/build/examples/`. That's it!
 
 ### Next: [[Working with NI LRT over SSH and SFTP|Working with NI LRT over SSH and SFTP]]
