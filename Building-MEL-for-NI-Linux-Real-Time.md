@@ -11,17 +11,23 @@ Host System | NI LRT x64 (cRIO) | NI LRT ARM (myRIO)
 Windows | [Download](http://www.ni.com/download/labview-real-time-module-2018/7810/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7813/en/)
 Linux | [Download](http://www.ni.com/download/labview-real-time-module-2018/7811/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7812/en/)
 
-You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents of the `.tar.xz`. MEL expects the compilers to be saved in `C:/dev/nilrt-x64` or `C:/dev/nilrt-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
+You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents of the `.tar.xz`. 
+
+```shell
+> choco install 7zip
+```
+
+MEL expects the compilers to be saved in `C:/dev/nilrt-x64` or `C:/dev/nilrt-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
 
 [[images/nirlt_location.png|height = 150px]]
 
-You will also need a CMake compatible build system for the GNU-based cross compiler, the two most popular being [Ninja](https://ninja-build.org/) and [Make](https://www.gnu.org/software/make/). `Make` comes pre-installed on most Linux distros, so you should use it if your host system is Linux based. For Windows, the easiest solution is to use Ninja:
+You will also need a CMake compatible build system for the GNU-based cross compiler. For Windows, the easiest solution is to use [Ninja](https://github.com/ninja-build/ninja/releases):
 
-**Ninja** - [Download](https://github.com/ninja-build/ninja/releases)
+```shell
+> choco install ninja
+```
 
-You can save `ninja.exe` wherever you like (e.g. `C:/bin/`), just make sure its location is [added](https://www.google.com/search?q=add+variable+to+path&rlz=1C1GCEV_enUS835US835&oq=add+vari&aqs=chrome.2.69i57j0l5.4384j0j7&sourceid=chrome&ie=UTF-8) to the `PATH` system variable and that it can be executed from your command prompt/terminal.
-
-### Generating Build Files with CMake
+### Generating Build Files
 
 Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the following commands:
 
@@ -41,7 +47,7 @@ Breaking these commands down, `cmake ..` calls CMake and tells it to look one di
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
-## Building
+## Building and Installing
 
 Compiling with `Ninja` is super simple. In the same terminal as before just call:
 
