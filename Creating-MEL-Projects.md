@@ -1,57 +1,69 @@
-Now you have the MEL library built, it's time to create your own project which uses it. Since you already have CMake installed, here's a typical C++ folder structure and `CMakeLists.txt` you can use as the basis for your own projects:
+### Setting Up your Project Directory and CMakeLists.txt
+
+Now you have the MEL library built and installed, it's time to create your own project which uses it. Here's a typical C++ folder structure and `CMakeLists.txt` you can start with:
+
+>**Note:** You can save yourself some time by downloading the provided **[project template](https://github.com/mahilab/MEL/tree/master/template).**
 
 ```shell
-my_project            # top level of your project
-├── bin               # conventionally where your compiled binaries (.exe) go
+MyProject             # top level of your project
+├── CMakeLists.txt    # your top-level CMakeLists.txt
 ├── build             # conventionally where building occurs
 ├── include           # where your header files live
-    ├── MyClass.hpp
-    ├── ...
+    ├── MyClass.hpp   # a class header file
+    ├── ...           # more header files
 ├── src               # where your source files live
-    ├── MyClass.cpp
-    ├── ...
-    ├── main.cpp
-├── CMakeLists.txt    # your top-level CMakeLists.txt
+    ├── MyClass.cpp   # a class source file
+    ├── ...           # more source files
+    ├── my_app.cpp    # an application file defining main()
 ```
 
-The `CMakeLists.txt` would then look like this:
-
+`CMakeLists.txt` would then look like this:
 ```cmake
-cmake_minimum_required(VERSION 3.7)
-# enable C++11
-set(CMAKE_CXX_STANDARD 11)
-# create project
-project(MyProject)
-# set binary output location (optional, but recommended)
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/bin")
-# include directories (your includes and MEL's)
-include_directories("include" "/path/to/.../MEL/include")
-# indicate where MEL.lib is
-link_directories("/path/to/.../MEL/lib")
-# create application
-add_executable(MyApp include/MyClass.hpp src/MyClass.cpp src/main.cpp)
-# link MEL
-target_link_libraries(MyApp MEL)
+# set minimum needed CMake version (always required)
+cmake_minimum_required(VERSION 3.13)
+# create your C++ project
+project(MyProject VERSION 0.1.0 LANGUAGES CXX)
+# find MEL::MEL and all available MEL::xxx modules
+find_package(MEL REQUIRED)
+# add your include directories
+include_directories("include")
+# create an app from your source files
+add_executable(my_app "include/MyClass.hpp" "src/MyClass.cpp" "src/my_app.cpp")
+# link your app to MEL libraries
+target_link_libraries(my_app MEL::MEL)
 ```
-You can save yourself some time by downloading the provided [project template](https://github.com/mahilab/MEL/tree/master/template). 
 
-> **Note:** If you built MEL statically, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`). You will have to manually link your project against all of the external libraries MEL links against. To figure out which libraries are required, consult MEL's `CMakeLists.txt`.
+
+
+If your're using MEL classes which target particular hardware, you need to link the the sub-module library that includes them. For example, to use Quanser devices:
+```cmake
+target_link_libraries(my_app MEL::quanser)
+```
+or to use myRIO:
+```cmake
+target_link_libraries(my_app MEL::myrio)
+```
+Note that we don't need to link to the core library MEL::MEL because MEL::quanser and MEL::myrio automatically import it as a dependency. You can also link against two compatible MEL sub-module libraries at once:
+```cmake
+target_link_libraries(my_app MEL::quanser MEL::myo)
+```
+
+### Building your Project
 
 To generate your project build files, open a command prompt at the top level of your project directory and run:
 ```shell
-cd build                         # change directory to ./build
-cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
+> mkdir build                      # make build directory if it doesn't exist
+> cd build                         # change directory to ./build
+> cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
 ```
 
-> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), don't forget to set `CMAKE_TOOLCHAIN_FILE` when calling CMake on your project! 
+> **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), don't forget to set `CMAKE_TOOLCHAIN_FILE` when calling CMake on your project (e.g. `-DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake"`)! 
 
 Now you can proceed to compile your project:
 
 ```shell
 > cmake --build . --config Release
 ```
-
-Remember, you should use the same compiler/generator that compiled MEL and **`MEL.dll or libMEL.so` should be visible by your application if you built MEL as a dynamic library**.
 
 ### Next: [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
