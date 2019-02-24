@@ -32,6 +32,8 @@ You may also choose to install a new theme. Good options include Dracula Officia
 
 The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is already configured to work with VS Code and the installed extensions. Make a local copy of the template anywhere you like and open the folder in VS Code. The main areas of interest are:
 
+[[images/vs_code.png]]
+
 - **CMake Tools** - A sidebar badge for the extension from which you can Configure, Build, Clean, etc. your project.
 - **Variant** - The [CMake Tools Variant](https://vector-of-bool.github.io/docs/vscode-cmake-tools/variants.html) currently selected.  Controls what configuration options are passed to CMake. Click to choose other options. The template defines two variants by default: 
     - **Release**
@@ -45,8 +47,6 @@ The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is alrea
 - **Debug** - Debugs a selected target displaying pertinent info in the Debug sidebar (you'll want to be in the Debug Variant)
 
 The template Variants and Kits are defined in two files in the `.vscode` folder: `cmake-kits.json` and `cmake-variants.yaml`. We don't recommend you change the Kits, but feel free to expand the Variants as your CMake project options grow.
-
-[[images/vs_code.png]]
 
 You're now ready to start developing MEL based apps! From VS Code you have everything at your fingertips, and should no longer have to execute CMake commands from the terminal. Finally note that a handful of useful CMake Tools commands can be accessed via the command palette with Ctrl+Shift+P and by typing "cmake".
 
