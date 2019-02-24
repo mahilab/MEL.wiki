@@ -13,7 +13,7 @@ The first program we need is [Git](https://git-scm.com/downloads), which provide
 > git --version        # make sure Git was install correctly
 ```
 
-Let's use Git to download all of MEL's source code. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/` but it shouldn't matter) and run the following command:
+Let's use Git to download all of MEL's source code. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following command:
 
 ```shell
 > git clone https://github.com/mahilab/MEL    # make local copy of the MEL master repository
