@@ -54,7 +54,7 @@ To generate your project build files, open a command prompt at the top level of 
 ```shell
 > mkdir build                      # make build directory if it doesn't exist
 > cd build                         # change directory to ./build
-> cmake ..   -G "GENERATOR STRING" # call cmake with same generator used for MEL
+> cmake .. -G "GENERATOR STRING"   # call cmake with same generator used for MEL
 ```
 
 > **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), don't forget to set `CMAKE_TOOLCHAIN_FILE` when calling CMake on your project (e.g. `-DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake"`)! 
