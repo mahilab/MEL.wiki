@@ -8,7 +8,7 @@ Start by downloading [VS Code](https://code.visualstudio.com/):
 > choco install vscode    # this one may take a bit, be patient
 ```
 
-o ahead and download the [Ninja](https://ninja-build.org/) too. This will make the integrated CMake experience better later on.
+Go ahead and download the [Ninja](https://ninja-build.org/) too. This will make the integrated CMake experience better later on when we install the CMake Tools extension.
 
 ```shell
 > choco install ninja
