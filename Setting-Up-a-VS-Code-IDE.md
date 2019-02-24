@@ -16,18 +16,32 @@ o ahead and download the [Ninja](https://ninja-build.org/) too. This will make t
 
 Now open VS Code! We recommended watching these [introductory videos](https://code.visualstudio.com/docs/getstarted/introvideos) before continuing here.
 
-### Extensions
+### Required Extensions
 
 There are three extensions you will need:
 
-1. **C/C++** - extension from Microsoft offering code completion, IntelliSense, debuging, etc.
-2. **CMake Tools** - extension which integrates CMake with VS Code and C/C++ extension
-3. **CMake** - just a syntax highlighter for CMake files (not strictly needed, but you'll want to have it)
+1. **C/C++** - Extension from Microsoft offering code completion, IntelliSense, debuging, etc. ([documentation](https://code.visualstudio.com/docs/languages/cpp))
+2. **CMake Tools** - Extension which integrates CMake with VS Code and C/C++ extension ([documentation](https://vector-of-bool.github.io/docs/vscode-cmake-tools/index.html#))
+3. **CMake** - A simple syntax highlighter for CMake files (not strictly needed, but you'll want to have it)
 
 [[images/vs_code_ex.png|height = 150px]]
 
 You may also choose to install a new theme. Good options include Dracula Official, One Dark Pro, and Material Theme.
 
 ### MEL Template Usage
+
+The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is already configured for use with VS Code and the extensions you just installed. Make a local copy of the template anywhere you like and open the folder in VS Code. The main areas of interest are:
+
+- **CMake Tools** - A sidebar badge for the extension from which you can Configure, Build, Clean, etc. your project.
+- **Variant** - The [CMake Tools Variant](https://vector-of-bool.github.io/docs/vscode-cmake-tools/variants.html) currently selected.  Controls what configuration options are passed to CMake. Click to choose other options. The template defines two variants by default: 
+    - **Release**
+    - **Debug**
+- **Kit** - The [CMake Tools Kit](https://vector-of-bool.github.io/docs/vscode-cmake-tools/kits.html) currently selected. Controls which compiler or toolchain CMake is told to generate files for. Click to choose other options. The template defines four kits:
+    - **msvc-x86** - uses MSVC 32-bit compiler 
+    - **msvc-x64** - uses MSVC 64-bit compiler
+    - **nilrt-arm** - uses NI LRT ARM cross compiler (for myRIO users)
+    - **nilrt-x64** - uses NI LRT x64 cross compiler (for cRIO users)
+- **Build** - Builds a selected target ([all] by default, but could be a single lib/exe if your project defines multiple targets)
+- **Debug** - Debugs a selected target displaying pertinent info in the Debug sidebar (you'll want to be in the Debug Variant)
 
 [[images/vs_code.png]]
