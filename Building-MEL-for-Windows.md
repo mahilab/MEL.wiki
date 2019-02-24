@@ -96,9 +96,9 @@ Breaking these commands down, `cmake ..` calls CMake and tells it to look one di
 
 |CMake Option|Effect|
 |---|---|
-|`EXAMPLES`|Builds MEL example applications|
-|`DISABLE_LOG`|Disables MEL's built in error logging system|
-|`BUILD_DOC`|Builds MEL's HTML documentation ([Doxygen](http://www.stack.nl/~dimitri/doxygen/) must be installed)|
+|`MEL_EXAMPLES`|Builds MEL example applications|
+|`MEL_DISABLE_LOG`|Disables MEL's built in error logging system|
+|`MEL_BUILD_DOC`|Builds MEL's HTML documentation ([Doxygen](http://www.stack.nl/~dimitri/doxygen/) must be installed)|
 
 The CMake output should look something like this:
 
