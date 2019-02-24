@@ -2,11 +2,26 @@
 
 ## Required Setup and Installation
 
-> **Note:** Quanser DAQs only support Windows.
+You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other compilers exist (MinGW, Clang, etc.), the majority of the hardware API's MEL leverages were built with MSVC and thus can only be linked against under MSVC. You have two options for aquiring MSVC:
 
-You will first need to download and install the [Microsoft Visual Studio](https://www.visualstudio.com/) IDE which optionally comes with the MSVC C++ toolchain. Be sure to check the options for installing the C++ language during the installation. Quanser's hardware SDK was built with this compiler, so **the MSVC compiler must be used when building MEL for Quanser hardware**.
+1. Download the the minimum required [build tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) (recommended for MEL-flavored [[VS Code|Setting up a VS Code IDE]])
+```shell
+> choco install visualstudio2017-workload-vctools
+```
+2. Download the full [Visual Studio Community IDE](https://visualstudio.microsoft.com/downloads/)
+```shell
+> choco install visualstudio2017-workload-nativedesktop
+```
 
-MEL requires that you have Quanser's HIL SDK installed. The SDK contains the necessary device drivers, C/C++ headers and static libraries. There are two options for obtaining the SDK: **1)** as a part of Quanser's QUARC MATLAB/Simulink software, or **2)** as a standalone installation obtained by contacting Quanser directly (or if you are a MAHI Lab member, this can be found in the MAHI Box drive). Note that MEL Quanser support has no dependency on MATLAB/Simulink, but QUARC may require that they are installed to successfully complete its own installation. The HIL SDK standalone can be installed without MATLAB present.
+## Hardware Specific Setup
+
+MEL's CMake build system automatically scans your system to determine what hardware APIs you have installed and thus what hardware it can build modules for. Therefore, if you intend to use a particular DAQ or device in MEL, you need to have the correct software installed.
+
+#### Quanser HIL (Q2-USB, Q8-USB, Q-PID)
+
+MEL requires that you have Quanser's HIL SDK installed. The SDK contains the necessary device drivers, C/C++ headers and static libraries. There are two options for obtaining the SDK: **1)** as a part of Quanser's QUARC MATLAB/Simulink software, or **2)** as a standalone installation obtained by contacting Quanser directly. You likely received one of these with your device. 
+
+> **Note:** MEL Quanser support has no dependency on MATLAB/Simulink, but QUARC may require that they are installed to successfully complete its own installation. The HIL SDK standalone can be installed without MATLAB present.
 
 After installing, ensure that the HIL C/C++ headers and static libraries are located in the following locations:
 ```shell
@@ -21,9 +36,15 @@ C:/Program Files/Quanser/HIL SDK/lib/windows  # 32-bit libraries
 C:/Program Files/Quanser/HIL SDK/lib/win64    # 64-bit libraries
 ```
 
-You may also want to ensure that your Quanser hardware is successfully recognized by Windows by checking for its existence in `Device Manager` under `Universal Serial Bus controllers` when it is plugged in and powered on.
+>**Note:** MAHI Lab members can the HIL SDK in the MAHI Box Drive
 
->**Note:** If you prefer to install QUARC elsewhere, make sure you update the expected path at the top of MEL's [CMakeLists.txt](https://github.com/epezent/MEL/blob/master/CMakeLists.txt).
+#### National Instruments DAQmx
+
+>**Note:** MEL support for NI DAQmx is currently a work in progress. Use with caution.
+
+Download the [NI-DAQmx 18.6 Full (32-bit & 64-bit)](http://www.ni.com/en-us/support/downloads/drivers/download.ni-daqmx.html#291872) drivers and APIs.
+
+You may also want to ensure that your Quanser hardware is successfully recognized by Windows by checking for its existence in `Device Manager` under `Universal Serial Bus controllers` when it is plugged in and powered on.
 
 ## Generating Build Files with CMake
 
