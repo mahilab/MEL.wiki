@@ -83,7 +83,7 @@ In the same terminal as before:
 ```shell
 > cmake --build . --target install --config Release
 ```
-Under the hood, this calls Ninja and the NI cross-compiler to build MEL in the `Release` configuration. It then installs MEL's libraries, header files, and examples to your system in either `C:/Program Files/` or `C:/Program Files (x86)/`. You make also wish to build and install the `Debug` configuration as well:
+Under the hood, this calls Ninja and the NI cross-compiler to build MEL in the `Release` configuration. It then installs MEL's libraries, header files, and examples to your system in either `C:/Program Files/` or `C:/Program Files (x86)/`. You may also wish to build and install the `Debug` configuration as well:
 ```shell
 > cmake --build . --target install --config Debug
 ```
