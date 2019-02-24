@@ -30,7 +30,7 @@ You may also choose to install a new theme. Good options include Dracula Officia
 
 ### MEL Template Usage
 
-The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is already configured for use with VS Code and the extensions you just installed. Make a local copy of the template anywhere you like and open the folder in VS Code. The main areas of interest are:
+The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is already configured for use with VS Code and the installed. Make a local copy of the template anywhere you like and open the folder in VS Code. The main areas of interest are:
 
 - **CMake Tools** - A sidebar badge for the extension from which you can Configure, Build, Clean, etc. your project.
 - **Variant** - The [CMake Tools Variant](https://vector-of-bool.github.io/docs/vscode-cmake-tools/variants.html) currently selected.  Controls what configuration options are passed to CMake. Click to choose other options. The template defines two variants by default: 
