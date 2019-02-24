@@ -6,8 +6,6 @@ The easiest way to get started is to download and run the [LabVIEW 2018 myRIO So
 
 >**Note:** Rice University students can find the site wide LabVIEW serial [here](https://kb.rice.edu/page.php?id=69000).
 
-### Updating myRIO Firmware and Software
-
 After you have finished installing the software, power your myRIO and connect it to your computer via USB. Open NI MAX and locate your device under `Remote Systems`. If `Firmware Version` is less than `6.0.0f1`,  click `Update Firmware` and select `myRIO-1900_6.0.0.cfg`. Login to your device if prompted (if unsure, try `admin` as the username and leave the password blank).
 
 [[images/myrio_max_firmware.png|height = 400px]]
