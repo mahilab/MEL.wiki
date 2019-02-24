@@ -18,4 +18,3 @@ This wiki will walk you through everything you need to know about setting up, bu
 
 ## MELScope
 1. [[Getting Started|MELScope]]
-2. [[Usage|MELScope Usage]]
