@@ -1,6 +1,6 @@
 >**Note:** This guide assumes you've already downloaded `cmake`, `git`, and cloned the MEL master repository (see [[Getting Started|Getting Started]]).
 
-## Required Setup and Installation
+## Required Setup
 
 You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other compilers exist (MinGW, Clang, etc.), the majority of the hardware API's MEL leverages were built with MSVC and thus can only be linked against under MSVC. You have two options for aquiring MSVC:
 
@@ -15,8 +15,7 @@ You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other com
 
 ## Hardware Specific Setup
 
-MEL's CMake build system automatically scans your system to determine what hardware APIs you have installed and thus what hardware it can build modules for. Therefore, if you intend to use a particular DAQ or device in MEL, you need to have the correct software installed. Expand the sections below for the hardware you want MEL to support:
-
+MEL's CMake build environment automatically scans your system to determine what hardware APIs you have installed and thus what hardware it can build sub-modules for. Therefore, if you intend to use a particular DAQ or device in MEL, you need to have the correct software installed prior to building. Expand the sections below for the hardware you want MEL to support:
 
 <details>
   <summary><b>Quanser HIL (Q2-USB, Q8-USB, Q-PID)</b></summary><br/>
@@ -73,7 +72,7 @@ C:\WINDOWS\SysWOW64> regsvr32 myo32.dll
 
 </details><br/>
 
-## Generating Build Files with CMake
+## Generating Build Files
 
 After you've installed all the hardware APIs you want, open an **Administrator** terminal in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the following commands:
 
@@ -125,7 +124,7 @@ Here you can see that the core MEL library, `MEL::MEL` will be built. In additio
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
-## Building
+## Building and Installing
 
 In the same terminal as before:
 ```shell
