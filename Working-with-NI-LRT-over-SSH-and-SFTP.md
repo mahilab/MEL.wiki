@@ -67,10 +67,6 @@ In WinSCP, go to `Options > Preferences > Transfer`. With `Default` selected, cl
 
 [[images/winscp_upload.png|height = 400px]]
 
-Drag and drop the recently built `libMEL.so` from the host to `/usr/local/lib`. This will make it globally accessible by all MEL based programs. 
-
-[[images/winscp_libMEL.png|height = 100px]]
-
 Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder named `examples`, then copy over each example binary. 
 
 [[images/winscp_examples.png|height = 400px]]
@@ -80,8 +76,6 @@ Navigate to `/home/[username]/` and create a folder named `MEL` and a sub-folder
 </details>
 
 ## Running the Examples
-
-First, restart the device so that `libMEL.so` will be loaded on boot.
 
 Like SFTP, you should have an SSH client available through your command prompt (if you don't, you can download and install [PuTTY](https://www.putty.org/) instead). 
 
@@ -104,7 +98,5 @@ Hello, World!
 ```
 
 Proceed to run any other examples you wish.
-
-> **Note:** If you get error message `./hello_world: error while loading shared libraries: libMEL.so: cannot open shared object file: No such file or directory` then you either forgot to copy over the `libMEL.so` binary in the previous section and/or forgot to reboot your device.
 
 ### Next: [[Creating MEL Projects|Creating MEL Projects]]
