@@ -17,7 +17,7 @@ You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents
 > choco install 7zip
 ```
 
-MEL expects the compilers to be saved in one of two directories:
+MEL expects the x64 and ARM compilers to be saved in the following directories, respectively:
 
 ```
 C:/dev/nilrt-x64
