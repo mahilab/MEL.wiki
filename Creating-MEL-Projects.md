@@ -59,7 +59,7 @@ To generate your project build files, open a command prompt at the top level of 
 
 > **Note:** If you are compiling for NI embedded systems (myRIO/cRIO), don't forget to set `CMAKE_TOOLCHAIN_FILE` when calling CMake on your project. 
 
-> (e.g.`-DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake"`)
+> (e.g.`cmake .. -G Ninja -DCMAKE_TOOLCHAIN_FILE="../cmake/nilrt-arm-toolchain.cmake"`)
 
 Now you can proceed to compile your project:
 
