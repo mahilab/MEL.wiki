@@ -1,38 +1,47 @@
 ## Required Setup
 
-To get started, you will need to download two common utility programs:
-- [git](https://git-scm.com/downloads) - command line source control and interface to GitHub so we can download and keep up-to-date with MEL's source code
-- [CMake](https://cmake.org/download) - command line tool to generate platform, compiler, and hardware specific build files or workspaces from MEL's source code
+To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide we will use Chocolatey to install most of our needed software. You can always download and install software manually if you prefer.
 
-When installing **git**, all options can be left at their default. When installing **CMake**, be sure to check the option which adds it to the `PATH` system variable. Afterwards, ensure that both programs have been added to the `PATH` system variable by opening a terminal (e.g. PowerShell or Command Prompt) anywhere and attempting to run them:
+>**Note:** Always run Chocolatey from an **Administrator** Command Prompt or Powershell terminal. You can do this by right clicking the Desktop, Start Menu, or Taskbar icon for the terminal and choosing `Run as Administrator`. Also, when installing command line tools, it may be necessary to restart you terminal before the tool will become visible.
+
+The first program we need is [Git](https://git-scm.com/downloads), which provides command line source control and an interface to GitHub so you can download and keep up-to-date with MEL. Download it using Chocolatey (`choco`):
 
 ```shell
-> git
-> cmake
-```
-
-If either program is not found, manually add it to the `PATH` by navigating to:
-`Control Panel -> System and Security -> System -> Advanced system settings -> Environment Variables`. Under `System variables`, edit `PATH` to include the lines:
-```
-C:\Program Files\Git\bin
-C:\Program Files\CMake\bin
+> choco install git    # install git using Chocolatey
+> git --version        # make sure Git was install correctly
 ```
 
 ## Cloning MEL with Git
 
-The first step to using MEL is, of course, downloading all of it's source material. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following `git` command:
+The first step to using MEL is, of course, downloading all of its source material. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following command:
 
 ```shell
-> git clone https://github.com/mahilab/MEL # make local copy of MEL repository
+> git clone https://github.com/mahilab/MEL    # make local copy of the MEL master repository
 ```
 
-git will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will not affect the master repository unless they are submitted for a pull request and accepted.
+Git will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will not affect the master repository unless they are submitted for a pull request and accepted.
 
-## What is CMake?
+## CMake
 
-MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things, such as a Make `makefile`, a Ninja `build.ninja` file, or a Visual Studio `.sln` solution file. Which type of build files are generated depends on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with MSVC, so we use CMake to generate a Visual Studio solution from MEL's source files. Likewise, when using NI Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which cannot be used with Visual Studio, so we use tools like Ninja or Make. Note that the logic and options CMake uses to generate build files are all located in a single file in MEL's root called `CMakeLists.txt`. You shouldn't ever need to modify this file directly.
+MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things depending on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with Microsoft Visual C++ (MSVC), so we use CMake to generate a Visual Studio solution `.sln` file from MEL's source files. Likewise, when using National Instruments Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which is incompatible with MSVC or Visual Studio, so we generate a `.ninja` file to use with the cross-platform build tool Ninja. Go ahead and install CMake using `choco`:
 
-Detailed guides for using CMake to generate build files for youhardware will be presented later in this tutorial. For now, there are a few generic options you may wish to keep in mind:
+```shell
+> choco install cmake --installargs 'ADD_CMAKE_TO_PATH=System'    # install CMake, adding it to the system PATH
+> cmake --version                                                 # make sure CMake was installed correctly
+```
+
+### Next: [[Quanser Users|Building MEL for Quanser]]
+### Next: [[myRIO Users|Installing myRIO Software]]
+
+
+
+
+
+
+
+<!---
+
+Detailed guides for using CMake to generate build files for you hardware will be presented later in this tutorial. For now, there are a few generic options you may wish to keep in mind:
 
 |CMake Option|Effect|
 |---|---|
@@ -50,5 +59,5 @@ Of course, there are reasons you may want to compile MEL statically. For instanc
 
 >**Note:** If you choose to compile and link MEL statically, you will need to read through MEL's `CMakeLists.txt` to figure out which libraries MEL is linking against, and link against these in your own application. In addition, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`).
 
-### Next: [[Quanser Users|Building MEL for Quanser]]
-### Next: [[myRIO Users|Installing myRIO Software]]
+-->
+
