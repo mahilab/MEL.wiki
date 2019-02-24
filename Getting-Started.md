@@ -1,6 +1,6 @@
 ## Chocolatey
 
-To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide we will use Chocolatey to install most of our needed software, *but you can always download and install software manually if you prefer*.
+To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide we will use Chocolatey to install most of our needed software, *but a direct link will always be provided to download and install software manually if you prefer*.
 
 >**Note:** Always run Chocolatey from an **Administrator** Command Prompt or Powershell terminal. You can do this by right clicking the Desktop, Start Menu, or Taskbar icon for the terminal and choosing `Run as Administrator`. Also, when installing command line tools, it may be necessary to restart you terminal before the tool will become visible.
 
