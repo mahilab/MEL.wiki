@@ -22,7 +22,7 @@ There are three extensions you will need:
 
 1. **C/C++** - Extension from Microsoft offering code completion, IntelliSense, debuging, etc. ([documentation](https://code.visualstudio.com/docs/languages/cpp))
 2. **CMake Tools** - Extension which integrates CMake with VS Code and C/C++ extension ([documentation](https://vector-of-bool.github.io/docs/vscode-cmake-tools/index.html#))
-3. **CMake** - A simple syntax highlighter for CMake files (not strictly needed, but you'll want to have it)
+3. **CMake** - A simple syntax highlighter for CMake files
 
 [[images/vs_code_ex.png|height = 150px]]
 
