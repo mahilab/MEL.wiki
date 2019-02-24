@@ -89,7 +89,7 @@ Now we call CMake to generate our build files. You must pass the `-DQUANSER=ON` 
 ```
 or
 ```shell
-> cmake .. -G "Visual Studio 15 2017"          # 32-bit compile
+> cmake .. -G "Visual Studio 15 2017" -DMEL_EXAMPLES=ON         # 32-bit compile
 ```
 
 Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "GENERATOR STRING"` sets the generator, and `-D[OPT]=ON` turns the specified option on. MEL provides the following options when building with CMake:
