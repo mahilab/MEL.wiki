@@ -10,7 +10,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 
 ## NI Linux Real-Time Users (myRIO, cRIO)
 1. [[Getting Started|Getting Started]]
-2. [[Installing myRIO Software|Installing myRIO Software]]
+2. [[Installing NI Software|Installing NI Software]]
 3. [[Building MEL|Building MEL for NI Linux Real-Time]]
 4. [[Working over SSH & SFTP|Working with NI LRT over SSH and SFTP]]
 5. [[Creating MEL Projects|Creating MEL Projects]]
