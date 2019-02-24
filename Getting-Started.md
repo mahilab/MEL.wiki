@@ -30,8 +30,8 @@ MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the au
 > cmake --version                                                 # make sure CMake was installed correctly
 ```
 
-### Next: [[Windows Users|Building MEL for Windows]]
-### Next: [[NI Linux Real-Time Users|Installing myRIO Software]]
+### Next: [[Windows Users (Quanser and NI DAQmx)|Building MEL for Windows]]
+### Next: [[NI Linux Real-Time Users (myRIO and cRIO)|Installing NI Software]]
 
 
 
