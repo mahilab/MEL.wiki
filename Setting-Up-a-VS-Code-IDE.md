@@ -14,7 +14,7 @@ Go ahead and download the [Ninja](https://ninja-build.org/) too if you don't alr
 > choco install ninja
 ```
 
-Now open VS Code! We recommended watching these [introductory videos](https://code.visualstudio.com/docs/getstarted/introvideos) before continuing here.
+Now open VS Code! We recommended watching these [introductory videos](https://code.visualstudio.com/docs/getstarted/introvideos) before continuing.
 
 ### Required Extensions
 
