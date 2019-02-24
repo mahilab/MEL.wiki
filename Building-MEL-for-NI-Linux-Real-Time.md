@@ -53,10 +53,23 @@ Breaking these commands down, `cmake ..` calls CMake and tells it to look one di
 
 The CMake output should look something like this:
 
+```shell
+-- The C compiler identification is GNU 6.3.0
+-- The CXX compiler identification is GNU 6.3.0
+
+...
+
+Building MEL::MEL
+Building MEL::myrio
+Building MEL examples
+-- Configuring done
+-- Generating done
+-- Build files have been written to: C:/Git/MEL/build
+```
+
+Here you can see that the core MEL library, `MEL::MEL` will be built. In addition, since we are compiling for NI LRT ARM, the MEL::myrio sub-module library will be built.
 
 Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
-
-
 
 ## Building and Installing
 
