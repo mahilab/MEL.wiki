@@ -9,7 +9,6 @@ To build MEL for National Instruments embedded devices running real-time Linux, 
 Host System | NI LRT x64 (cRIO) | NI LRT ARM (myRIO)
 :---:|:---:|:---:
 Windows | [Download](http://www.ni.com/download/labview-real-time-module-2018/7810/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7813/en/)
-Linux | [Download](http://www.ni.com/download/labview-real-time-module-2018/7811/en/) | [Download](http://www.ni.com/download/labview-real-time-module-2018/7812/en/)
 
 You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents of the `.tar.xz`. 
 
