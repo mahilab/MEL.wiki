@@ -101,10 +101,7 @@ Breaking these commands down, `cmake ..` calls CMake and tells it to look one di
 |`DISABLE_LOG`|Disables MEL's built in error logging system|
 |`BUILD_DOC`|Builds MEL's HTML documentation ([Doxygen](http://www.stack.nl/~dimitri/doxygen/) must be installed)|
 
-
-
-
-Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
+The CMake output should look something like this:
 
 ```shell
 -- Selecting Windows SDK version 10.0.17763.0 to target Windows 10.0.17134.
@@ -116,7 +113,6 @@ Once CMake has completed, the build folder will be populated with all of the nec
 Building MEL::MEL
 -- Found HIL: C:/Program Files/Quanser/QUARC/lib/win64/hil.lib
 Building MEL::quanser
--- Found NIDAQmx: C:/Program Files (x86)/National Instruments/Shared/ExternalCompilerSupport/C/lib64/msvc/NIDAQmx.lib
 -- Found Myo: C:/Program Files/myo-sdk-win-0.9.0/lib/myo64.lib
 Building MEL::myo
 Building MEL examples
@@ -125,19 +121,21 @@ Building MEL examples
 -- Build files have been written to: C:/Git/MEL/build
 ```
 
+Here you can see that the core MEL library, `MEL::MEL` will be built. In addition, HIL and Myo SDKs were found, so the sub-module libraries `MEL::quanser` and `MEL::myo` will also be built. Additional sub-module libraries will not be built if the appropriate SDKs cannot be located.
+
+Once CMake has completed, the build folder will be populated with all of the necessary build files among other CMake specific files. Next, we move on to building MEL from the generated files.
 
 ## Building
 
-There are a couple of options here. The easiest is to let CMake's `build` command do all the hard work. In the same terminal as before:
+In the same terminal as before:
 ```shell
-> cmake --build . --config Release
+> cmake --build . --target install --config Release
 ```
-Under the hood, this calls the MSVC compiler to build MEL in the `Release` configuration. You could also use `Debug` here as well if you wanted to use that configuration instead.
+Under the hood, this calls the MSVC compiler to build MEL in the `Release` configuration. It then installs MEL's libraries, header files, and examples to your system in either `C:/Program Files/` or `C:/Program Files (x86)/`. You make also wish to build and install the `Debug` configuration as well:
+```shell
+> cmake --build . --target install --config Debug
+```
 
-The other option is to just open the generated `MEL.sln` file located in the `MEL/build` folder, with which you can use Visual Studio's GUI interface to build MEL. You can find multiple tutorials for using Visual Studio online.
-
-In either case, the MEL library binary will be compiled to `MEL/build/Release/MEL.dll` and example binaries will be compiled to `MEL/build/examples/Release/*.exe`. To run examples, you will need to ensure that the examples can access `MEL.dll`. The easiest way to do this is to move `MEL.dll` to the same location as the example binaries. A more permanent solution is to add `MEL.dll` to the globally visible location `C:/Windows/System32` and [register it](https://stackoverflow.com/questions/4897685/how-do-i-register-a-dll-file-on-windows-7-64-bit).
-
->**Note:** If you have the `MOVE_BINS` CMake option enabled, `MEL.lib` will be moved to `MEL/lib/` and `MEL.dll` and example/test applications will be moved to `MEL/bin` after compilation. This is convenient if you only intend to build MEL for a single platform. If you are building for multiple platforms (e.g. cross compiling multiple NI architectures), this is not a good idea as the binaries will overwrite and or conflict with each other.
+>**Note:** If you decided to install the Visual Studio IDE, you can optionally open the generated `MEL.sln` in `MEL/build/` and build from the GUI interface.
 
 ### Next: [[Creating MEL Projects|Creating MEL Projects]]
