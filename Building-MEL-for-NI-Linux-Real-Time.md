@@ -17,7 +17,14 @@ You will need [7-Zip](https://www.7-zip.org/) or similar to extract the contents
 > choco install 7zip
 ```
 
-MEL expects the compilers to be saved in `C:/dev/nilrt-x64` or `C:/dev/nilrt-arm`, both of which should contain `sysroots/`, `relocate_sdk.py`, etc.
+MEL expects the compilers to be saved in one of two directories:
+
+```
+C:/dev/nilrt-x64
+C:/dev/nilrt-arm
+```
+
+both of which should contain `sysroots/`, `relocate_sdk.py`, etc:
 
 [[images/nirlt_location.png|height = 150px]]
 
