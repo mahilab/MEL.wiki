@@ -1,4 +1,4 @@
-## Required Setup
+## Chocolatey
 
 To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide we will use Chocolatey to install most of our needed software. You can always download and install software manually if you prefer.
 
