@@ -16,3 +16,4 @@ o ahead and download the [Ninja](https://ninja-build.org/) too. This will make t
 
 Now open VS Code! We recommended watching these [introductory videos](https://code.visualstudio.com/docs/getstarted/introvideos) before continuing here.
 
+### Required Extensions
