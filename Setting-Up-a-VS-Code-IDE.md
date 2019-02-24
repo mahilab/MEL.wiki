@@ -45,3 +45,13 @@ The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is alrea
 - **Debug** - Debugs a selected target displaying pertinent info in the Debug sidebar (you'll want to be in the Debug Variant)
 
 [[images/vs_code.png]]
+
+You're now ready to start developing MEL based apps! From VS Code you have everything at your fingertips, and should no longer have to execute CMake commands from the terminal. Here are a handful of CMake Tools commands (accessed via the command pallet with Ctrl+Shift+P):
+
+### Note to NI LRT Users
+
+Cross-comping for NI LRT with VS Code is pretty good, but not quite as good as compiling naively for Windows. For one, you will not be able to debug the app since it's running remotely (though it [may actually be possible](https://medium.com/@spe_/debugging-c-c-programs-remotely-using-visual-studio-code-and-gdbserver-559d3434fb78) with some determination). Second, CMake Tools does not yet correctly provide the Microsoft C/C++ extension with information about our toolchain, particularly where the STL headers are located, and you may notice green squigglies under some of your includes. Hopefully this will be [fixed soon](https://github.com/vector-of-bool/vscode-cmake-tools/pull/636). That said, VS Code still does a pretty good job providing auto-completions, and errors will still be highlighted after an unsuccessful compilation. 
+
+NI LRT users will be happy to know that VS Code has a built in terminal (which uses PowerShell under the hood), so you can use SSH/SFTP to interact with your myRIO or cRIO directly from the IDE. You can even have a split side-by-side view, one for SSH and one for SFTP:
+
+[[images/vs_code_terminal.PNG]]
