@@ -58,4 +58,4 @@ NI LRT users will be happy to know that VS Code has a built in terminal (which u
 
 [[images/vs_code_terminal.PNG]]
 
-### Next: [Checkout MEL Examples](https://github.com/mahilab/MEL/tree/master/examples)
+### Next: [MEL Examples](https://github.com/mahilab/MEL/tree/master/examples)
