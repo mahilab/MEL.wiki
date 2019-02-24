@@ -1,4 +1,4 @@
-## Installation
+## myRIO
 
 This guide will walk you through the steps to install National Instruments supplied software and drivers for your NI myRIO. Though LabVIEW isn't technically *required* to use MEL with myRIO, we do this to ensure that your myRIO firmware is up to date with the latest version of NI RT Linux. It's also probably a good idea to have NI MAX at your disposal to aid in the configuration of your myRIO (e.g. connecting to a wireless network, obtaining IP address, etc.).
 
@@ -6,7 +6,7 @@ The easiest way to get started is to download and run the [LabVIEW 2018 myRIO So
 
 >**Note:** Rice University students can find the site wide LabVIEW serial [here](https://kb.rice.edu/page.php?id=69000).
 
-## Updating myRIO Firmware and Software
+### Updating myRIO Firmware and Software
 
 After you have finished installing the software, power your myRIO and connect it to your computer via USB. Open NI MAX and locate your device under `Remote Systems`. If `Firmware Version` is less than `6.0.0f1`,  click `Update Firmware` and select `myRIO-1900_6.0.0.cfg`. Login to your device if prompted (if unsure, try `admin` as the username and leave the password blank).
 
