@@ -4,14 +4,14 @@ To get started, download and install [Chocolatey](https://chocolatey.org/), a pa
 
 >**Note:** Always run Chocolatey from an **Administrator** Command Prompt or Powershell terminal. You can do this by right clicking the Desktop, Start Menu, or Taskbar icon for the terminal and choosing `Run as Administrator`. Also, when installing command line tools, it may be necessary to restart you terminal before the tool will become visible.
 
+## Git
+
 The first program we need is [Git](https://git-scm.com/downloads), which provides command line source control and an interface to GitHub so you can download and keep up-to-date with MEL. Download it using Chocolatey (`choco`):
 
 ```shell
 > choco install git    # install git using Chocolatey
 > git --version        # make sure Git was install correctly
 ```
-
-## Cloning MEL with Git
 
 The first step to using MEL is, of course, downloading all of its source material. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following command:
 
