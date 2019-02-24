@@ -17,3 +17,17 @@ o ahead and download the [Ninja](https://ninja-build.org/) too. This will make t
 Now open VS Code! We recommended watching these [introductory videos](https://code.visualstudio.com/docs/getstarted/introvideos) before continuing here.
 
 ### Extensions
+
+There are three extensions you will need:
+
+1. **C/C++** - extension from Microsoft offering code completion, IntelliSense, debuging, etc.
+2. **CMake Tools** - extension which integrates CMake with VS Code and C/C++ extension
+3. **CMake** - just a syntax highlighter for CMake files (not strictly needed, but you'll want to have it)
+
+[[images/vs_code_ex.png|height = 150px]]
+
+You may also choose to install a new theme. Good options include Dracula Official, One Dark Pro, and Material Theme.
+
+### MEL Template Usage
+
+[[images/vs_code.png]]
