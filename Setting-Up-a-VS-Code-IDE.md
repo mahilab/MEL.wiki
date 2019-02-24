@@ -36,8 +36,8 @@ The [MEL template](https://github.com/mahilab/MEL/tree/master/template) is alrea
 
 - **CMake Tools** - A sidebar badge for the extension from which you can Configure, Build, Clean, etc. your project.
 - **Variant** - The [CMake Tools Variant](https://vector-of-bool.github.io/docs/vscode-cmake-tools/variants.html) currently selected.  Controls what configuration options are passed to CMake. Click to choose other options. The template defines two variants by default: 
-    - **Release**
-    - **Debug**
+    - **Release** - the binaries are optimized for size and speed
+    - **Debug** - the binaries are not optimized and include embedded Debugging information
 - **Kit** - The [CMake Tools Kit](https://vector-of-bool.github.io/docs/vscode-cmake-tools/kits.html) currently selected. Controls which compiler or toolchain CMake is told to generate files for. Click to choose other options. The template defines four kits:
     - **msvc-x86** - uses MSVC 32-bit compiler 
     - **msvc-x64** - uses MSVC 64-bit compiler
