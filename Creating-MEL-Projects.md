@@ -67,6 +67,8 @@ Now you can proceed to compile your project:
 > cmake --build . --config Release
 ```
 
+Those using native Windows hardware should be able to immediately run their executables. NI LRT device users will have to transfer the resulting binaries to the device over SFTP and execute them via SSH.
+
 ### Next: [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
 <!---
