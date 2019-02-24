@@ -35,7 +35,7 @@ You will also need a CMake compatible build system for the GNU-based cross compi
 
 ### Generating Build Files
 
-Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/)`) and run the following commands:
+Open command prompt in the root MEL folder (e.g. `C:/Git/MEL/`) and run the following commands:
 
 ```shell
 > mkdir build  # make new directory for our out-of-place build
