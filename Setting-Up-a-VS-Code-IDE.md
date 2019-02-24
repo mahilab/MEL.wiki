@@ -57,3 +57,6 @@ Cross-comping for NI LRT with VS Code is pretty good, but not quite as good as w
 NI LRT users will be happy to know that VS Code has a built in terminal (which uses PowerShell under the hood), so you can use SSH/SFTP to interact with your myRIO or cRIO directly from the IDE. You can even have a split side-by-side view, one for SSH and one for SFTP:
 
 [[images/vs_code_terminal.PNG]]
+
+
+#### Next: [Checkout MEL Examples](https://github.com/mahilab/MEL/tree/master/examples)
