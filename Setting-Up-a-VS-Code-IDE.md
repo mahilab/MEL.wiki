@@ -5,7 +5,7 @@ We recommend using [Visual Studio Code](https://code.visualstudio.com/) (not to 
 Start by downloading [VS Code](https://code.visualstudio.com/):
 
 ```shell
-> choco install vscode    # this one may take a bit, be patient
+> choco install vscode
 ```
 
 Go ahead and download the [Ninja](https://ninja-build.org/) too if you don't already have it. This will make the integrated CMake experience better later on when we install the CMake Tools extension.
