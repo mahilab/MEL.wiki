@@ -19,7 +19,7 @@ if (t1 > t2)
     print(t3); // 10.01 s
 ```
 
-The advantage to using a `Time` over something like `double t3 = 10.01` is that the units are automatically kept track of. If you do need to convert `Times` to number types, the class provides conversions for you:
+The advantage to using a `Time` over something like `double t3 = 10.01` is that the units are automatically kept track of. If you do need to convert `Times` to numerical types, the class provides conversions for you:
 
 ```cpp
 double t1_s  = t1.as_seconds();
@@ -74,11 +74,11 @@ You may be wondering why there are no trailing digits in the print out. This is 
 Timer hybrid_timer(milliseconds(10), Timer::WaitMode::Hybrid);
 ```
 
-As long as your OS can sleep for relatively short periods, this is actually a decent solution. Unfortunately, Windows can't accurately sleep for much less than 1 millisecond, so in most situations you will use the default `WaitMode::Busy`. NI's Linux Real-Time on the other hand is more successful with hybrid Timers.
+As long as your OS can sleep for relatively short periods, this is actually a decent solution. Unfortunately, Windows can't accurately sleep for much less than 1 millisecond, so in most situations you will use the default `WaitMode::Busy`. NI's Linux Real-Time on the other hand is more successful with hybrid `Timers`.
 
 ## Timed Loops
 
-`Timer`'s primary utility is in creating accurately time loops since achieving a steady loop rate is critical to control and signal processing. Here's an example which creates a 1000 Hz control loop lasting for one minute:
+`Timer`'s primary utility is in creating accurately timed loops since achieving a steady loop rate is critical to control and signal processing. Here's an example which creates a 1000 Hz control loop lasting for one minute:
 
 ```cpp
 Time t = Time::Zero;
@@ -89,9 +89,10 @@ while (t < seconds(60)) {
 }
 ```
 
-Assuming your code takes less than a millisecond to finish, each loop iteration should last **exactly** one millisecond. For example, if your code took 250 microseconds to execute, then `Timer` would wait the remaining `750` microseconds providing you with a consistent 1000 Hz loop rate. If instead your code took 1100 microseconds, the `Timer` would not wait at all and count the iteration as a missed deadline.
+Assuming your code takes less than a millisecond to finish, each loop iteration should last **exactly** one millisecond. For example, if your code took 250 microseconds to execute, then `Timer` would wait the remaining 750 microseconds, providing you with a consistent 1000 Hz loop rate. If instead your code took 1100 microseconds, the `Timer` would not wait at all, and would count the iteration as a missed deadline.
 
-Timer keeps track of how many deadlines have been missed, and will start to log Warnings when miss rate exceeds 1%. You can lower or increase this value with the member function `set_acceptable_miss_rate()`. At anytime, you can also query the Timer performance using `get_misses()`, `get_miss_rate()`, and `get_wait_ratio()`.
+Each `Timer` keeps track of how many deadlines have been missed, and will start to log Warnings when its miss rate exceeds 1%. You can lower or increase this value with the member function `set_acceptable_miss_rate()`. At anytime, you can also query the `Timer` performance using `get_misses()`, `get_miss_rate()`, and `get_wait_ratio()`.
 
 On Windows, you should not have any trouble achieving 1000 Hz time loops. Beyond this up to 2000 Hz is doable, but you may start to see some instability. NI Linux Real-Time should be more performant and reliable overall.
 
+>**Note:** MEL is NOT a **hard** real-time control software. MEL's timing primitives would be considered **soft** or **firm** real-time, but are more than adequate for most mechatronics and research based needs. While MEL does target hard real-time systems using NI Linux Real-Time, these devices only guarantee hard real-time performance on the FPGA. MEL by virtue runs on the CPU, which, despite running real-time Linux, is NOT deterministic.
