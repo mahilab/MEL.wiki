@@ -20,7 +20,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 1. [[Core Concepts|Core Concepts]]
 2. [[DAQ and I/O|DAQ and I/O]]
 3. [[Mechatronics Primitives|Mechatronic Primitives]]
-4. [[Data Collection|Data Collection]]
+4. [[Logging and Data Collection|Logging and Data Collection]]
 5. [[Communication|Communication]]
 
 ## MELScope
