@@ -37,3 +37,28 @@ Each `Daq` contains a number of `Modules`. A `Module` can be thought of as a bus
 
 `Modules` are contained within `Daqs` as member variables, and may be organized in different ways to match the physical hardware configuration. For example, the `Modules` on `Q8Usb` are accessed directly through the class itself (e.g. `q8.AO`, `q8.DI`, `q8.encoder`, etc.), while `MyRio` provides an intermediate abstraction for each connector interface (e.g. `myrio.mxpA.DO`, `myrio.mspC.encoder`, `myrio.mxpB.AI`).
 
+## Channels
+
+Each `Module` contains a number of `Module::Channels`. `Channels` can be retrieved in two ways:
+
+```cpp
+Encoder::Channel     enc1 = myrio.mspC.encoder[1];        // bracket operator overload
+AnalogOutput::Channel ao0 = myrio.mspC.AO.get_channel(0); // member function
+```
+
+The current value on `Channels` of `Input` type `Modules` can be retrieved like so:
+```cpp
+int counts;
+counts = enc1.get_value();                  // with a channel variable, or ...
+counts = myrio.mspC.encoder[1].get_value(); // with the Module, or ...
+counts = myrio.mspC.encoder[1];             // automatic conversion
+```
+
+Likewise, the current value on `Channels` of `Output` type `Modules` can be set like so:
+```cpp
+double voltage = 5.0;
+ao0.set_value(voltage);              # with a channel variable, or ...
+myrio.mspC.AO[0].set_value(voltage); # with the Module, or ...
+myrio.mspC.AO[0] = voltage;          # automatic conversion
+```
+
