@@ -16,5 +16,12 @@ This wiki will walk you through everything you need to know about setting up, bu
 5. [[Creating MEL Projects|Creating MEL Projects]]
 6. [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
+## General Usage
+1. [[Core Concepts|Core Concepts]]
+2. [[DAQ and I/O|DAQ and I/O]]
+3. [[Mechatronics Primitives|Mechatronic Primitives]]
+4. [[Data Collection|Data Collection]]
+5. [[Communication|Communication]]
+
 ## MELScope
 1. [[Getting Started|MELScope]]
