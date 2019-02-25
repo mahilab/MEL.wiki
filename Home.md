@@ -17,11 +17,12 @@ This wiki will walk you through everything you need to know about setting up, bu
 6. [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
 ## Usage Tutorials
-1. [[Core Concepts|Core Concepts]]
-2. [[DAQ and I/O|DAQ and I/O]]
-3. [[Mechatronics Primitives|Mechatronic Primitives]]
-4. [[Logging and Data Collection|Logging and Data Collection]]
-5. [[Communication|Communication]]
+1. [[Console I/O|Console IO]]
+2. [[Handling Time|Handling Time]]
+3. [[DAQ|DAQ]]
+4. [[Mechatronic Primitives|Mechatronic Primitives]]
+5. [[Logging and Data Collection|Logging and Data Collection]]
+6. [[Communication|Communication]]
 
 ## MELScope
 1. [[Getting Started|MELScope]]
