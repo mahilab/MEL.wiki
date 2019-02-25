@@ -16,7 +16,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 5. [[Creating MEL Projects|Creating MEL Projects]]
 6. [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
-## Usage Tutorials
+## Basic Usage Tutorials
 1. [[Console I/O|Console IO]]
 2. [[Handling Time|Handling Time]]
 3. [[DAQ|DAQ]]
