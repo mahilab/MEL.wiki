@@ -59,7 +59,7 @@ options.add_options()
     ("h,help", "Prints helpful information.");
 ```
 
-which could then be invoke from the console in ways such as:
+which could then be invoked from the console in ways such as:
 
 ```shell
 > options.exe --help
