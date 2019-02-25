@@ -62,4 +62,7 @@ myrio.mspC.AO[0].set_value(voltage); // with the Module, or ...
 myrio.mspC.AO[0] = voltage;          // automatic conversion
 ```
 
-## Updating Modules and Modules
+## Updating Modules and Channels
+
+Setting or getting the current value on a `Module` only gets or sets the buffer value stored in memory in software. To synchronize this value with the real-world, you must explicitly update inputs and outputs. You can do this at three levels: the `Daq` level, the `Module` level, or the `Channel` level. 
+
