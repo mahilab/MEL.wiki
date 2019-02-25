@@ -16,7 +16,7 @@ This wiki will walk you through everything you need to know about setting up, bu
 5. [[Creating MEL Projects|Creating MEL Projects]]
 6. [[Setting Up a VS Code IDE|Setting Up a VS Code IDE]]
 
-## General Usage
+## Usage Tutorials
 1. [[Core Concepts|Core Concepts]]
 2. [[DAQ and I/O|DAQ and I/O]]
 3. [[Mechatronics Primitives|Mechatronic Primitives]]
