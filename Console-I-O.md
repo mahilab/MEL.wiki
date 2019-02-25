@@ -73,4 +73,4 @@ The options are then parsed and the values entered can be retrieved and used lat
 | [ex_chat.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_chat.cpp) | A console based chat room over a network |
 | [ex_ctrl_c_handling.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_ctrl_c_handling.cpp) | Overview of catching control events |
 | [ex_options.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_options.cpp) | Overview of the Options class |
-| [ex_keyboard.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_keyboard.cpp) | A more advanced form of keybaord input than shown above (Windows only) |
+| [ex_keyboard.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_keyboard.cpp) | Windows only Keyboard input |
