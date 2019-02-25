@@ -1,4 +1,4 @@
-Since your MEL applications will most likely be driven from the command line, MEL provides user friendly I/O functions in the header:
+Since your MEL applications will most likely be driven from the command line, MEL provides user friendly console I/O functions in the header:
 
 ```cpp
 #include <MEL/Core/Console.hpp>
@@ -39,8 +39,13 @@ bool my_handler(CtrlEvent event) {
 int main() {
     register_ctrl_handler(my_handler);
 
-    while (!g_stop_flag)
-        print("meow");
+    while (!g_stop_flag) {
+        my_really_dangerous_code.process();
+        // code that would cause catastrophic
+        // failure if not gracefully ended
+    }
+
+    my_really_dangerous_code.shut_down();        
 }
 ```
 
