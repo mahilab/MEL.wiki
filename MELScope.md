@@ -16,59 +16,39 @@ The easiest way to use MELScope is to simply download the standalone release:
 
 Extract the `.zip` to the location of your choice and run `MELScope.exe`. You may wish to pin MELScope to your taskbar for convenience.
 
-## Installation (Python 2.7)
+## Installation (Python 3)
 
 If you'd rather have the flexibility of running MELScope from the Python interpreter, follow these directions:
 
-1. Download [Python 2.7.13 (64-bit) Installer](https://www.python.org/downloads/release/python-2713/)
+1. Download [Python 3](https://www.python.org/) if you don't have it already:
 
-2. Run the installer and set the installation location to **C:\dev\Python27**. Ensure that the "Add python.exe to path" option is set to "Will be installed on local hard drive"
+```shell
+> choco install python
+```
 
-3. Download and install the [Microsoft Visual C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+2. Use `pip` to install the following packages:
 
-4. Go to the [Unofficial Windows Binaries for Python Extension Packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/) page. Download the latest binaries for **NumPy**, **SciPy**, and **MatPlotLib**. Make sure you select the correct build (i.e. listings ending with **-cp27-cp27m-win\_amd64.whl**). At the time of writing, the latest versions were:
+```shell
+> pip install numpy
+> pip install matplotlib
+> pip install PyYaml
+> pip install PyYAML
+> pip install qdarkstyle
+> pip install pyqtgraph
+```
 
-    - numpy-1.13.1+mkl-cp27-cp27m-win_amd64.whl
-    - scipy-0.19.1-cp27-cp27m-win_amd64
-    - matplotlib-2.0.2-cp27-cp27m-win_amd64
-
-5. Add the .whl files to a new directory **C:\dev\Python27\wheels**
-
-6. While in this directory in Windows Explorer, Shift+Right-Click in an empty space and select "Open command (or PowerShell) window here". Execute the following console commands **IN THIS ORDER**:
-
-   ```
-   pip install --upgrade pip
-   pip install numpy-1.13.1+mkl-cp27-cp27m-win_amd64.whl
-   pip install scipy-0.19.1-cp27-cp27m-win_amd64.whl
-   pip install matplotlib-2.0.2-cp27-cp27m-win_amd64.whl
-   pip install PyOpenGL
-   pip install PyOpenGL_accelerate
-   pip install PyYAML
-   pip install qdarkstyle
-   pip install pyflakes
-   pip install pyinstaller
-   pip install iPython
-   ```
-
-   **NOTE:** PyOpenGL_accelerate may fail to install if you skipped step 2. This is because it must be built from source and requires the legacy MSVC compiler be installed.
-
-7. Download and the [PyQt4 binaries for Python 2.7 (64-bit)](https://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.11.4/PyQt4-4.11.4-gpl-Py2.7-Qt4.8.7-x64.exe/download?use_mirror=managedway&r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fpyqt%2Ffiles%2FPyQt4%2FPyQt-4.11.4%2F&use_mirror=managedway). Run the installer and ensure that the Python installation directory is correctly identified as **C:\dev\Python27**
-
-8. Download the [PyQtGraph (x86-64) Installer](http://www.pyqtgraph.org/). Run the installer and ensure that the Python installation directory is correctly identified as **C:\dev\Python27**
-
-9. Create a new Python script called **test.py** and paste the following code. Run the script to test PyQt4 + PyQtGraph. Play around with each test example, particularly the benchmarks, to ensure everything is working properly.
+3. Create a new Python script called **test.py** and paste the following code. Run the script to test PyQt5 + PyQtGraph. Play around with each test example, particularly the benchmarks, to ensure everything is working properly.
 
   ```python
   import pyqtgraph.examples
   pyqtgraph.examples.run()
   ```
 
-  10. If you want to build MELScope as a executable yourself, use the following command in the command prompt (assuming you installed **pyinstaller**):
+4. If you want to build MELScope as a executable yourself, use the following command in the commands prompt:
 
+  ```shell
+  > pip install pyinstaller
+  > pyinstaller --noconsole --icon=melscope_icon.ico --clean MELScope.pyw
   ```
-  pyinstaller --noconsole --icon=melscope_icon.ico --clean MELScope.pyw
-  ```
-
-**NOTE:** The newer Python 3.6 and PyQt5 have been tested and were found to be less stable and slower than the more mature Python 2.7 + PyQt4 pairing when used with PyQtGraph. You may choose to install Python 3.6 and PyQt5 (or any combination of the two, really) but note that the installation procedure will differ slightly (specifically when downloading wheels/binaries and building PyOpenGl_accelerate).
 
 
