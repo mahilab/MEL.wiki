@@ -32,7 +32,7 @@ If you'd rather have the flexibility of running MELScope from the Python interpr
 > pip install numpy
 > pip install matplotlib
 > pip install PyYaml
-> pip install PyYAML
+> pip install PyQt5
 > pip install qdarkstyle
 > pip install pyqtgraph
 ```
