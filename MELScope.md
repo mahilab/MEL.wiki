@@ -12,7 +12,7 @@ You can add as many MELShare maps to MELScope as you like. You also have the opt
 
 The easiest way to use MELScope is to simply download the standalone release:
 
-[MELScope v0.2.2](https://github.com/mahilab/MEL/releases/download/v1.0.0/MELScope_v0.2.2.zip)
+[MELScope v0.3.0](https://github.com/mahilab/MEL/releases/download/v1.2.2/MELScope_v0.3.0.zip)
 
 Extract the `.zip` to the location of your choice and run `MELScope.exe`. You may wish to pin MELScope to your taskbar for convenience.
 
