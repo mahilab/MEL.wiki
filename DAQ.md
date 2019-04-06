@@ -67,7 +67,14 @@ myrio.mspC.AO[0] = voltage;          // automatic conversion
 Setting or getting the current value on a `Module` only sets or gets the buffered value stored in memory. To synchronize this value with the real-world, you must explicitly update inputs and outputs. You can do this at three levels: the `Daq` level, the `Module` level, or the `Channel` level. Here are a few examples:
 
 ```cpp
+myrio.update_input();       // updates all inputs on each myRIO connector
+myrio.update_output();      // updates all outputs on each myRIO connector
+myrio.mspA.update_input();  // updates all input modules on connector A
+myrio.mxpB.AO.update();     // updates all channels on AO module of connector B
+myrio.mspC.AI[1].update();  // updates only analog input channel 1 on connector C
 ```
 
-You are encouraged to call functions which update `DAQs` or `Modules` at together over per-`Channel` updates. Usually these functions will call a more performant read/write operation from the underlying device API. 
+You are encouraged to call functions which update `DAQs` or `Modules` together over per-`Channel` updates. Usually these functions will use a more efficient read/write operation from the underlying device API. 
+
+
 
