@@ -76,5 +76,12 @@ myrio.mspC.AI[1].update();  // updates only analog input channel 1 on connector 
 
 You are encouraged to call functions which update `DAQs` or `Modules` together over per-`Channel` updates. Usually these functions will use a more efficient read/write operation from the underlying device API. 
 
+## Relevant Examples
 
+| Example | Description |
+| --- | --- |
+| [ex_q2usb.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_q2usb.cpp) | General overview of Q2-USB usage |
+| [ex_q8usb.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_q8usb.cpp) | General overview of Q8-USB usage |
+| [ex_q8usb_loopback.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_q8usb_loopback.cpp) | Performs loopback on all analog and digital Q8-USB channels |
+| [ex_mryio.cpp](https://github.com/mahilab/MEL/blob/master/examples/ex_myrio.cpp) | General overview of myRIO usage |
 
