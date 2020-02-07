@@ -20,7 +20,7 @@ MEL's CMake build environment automatically scans your system to determine what 
 <details>
   <summary><b>Quanser HIL (Q2-USB, Q8-USB, Q-PID)</b></summary><br/>
 
-MEL requires that you have Quanser's HIL SDK installed. The SDK contains the necessary device drivers, C/C++ headers and static libraries. There are two options for obtaining the SDK: **1)** as a part of Quanser's QUARC MATLAB/Simulink software, or **2)** as a standalone installation obtained by contacting Quanser directly. You likely received one of these with your device. 
+MEL requires that you have Quanser's HIL SDK installed. The SDK contains the necessary device drivers, C/C++ headers and static libraries. There are two options for obtaining the SDK: **1)** as a part of Quanser's QUARC MATLAB/Simulink software, or **2)** as a standalone installation which can be downloaded from [Quanser's HIL SDK repository](https://github.com/quanser/hil_sdk_win64).
 
 > **Note:** MEL Quanser support has no dependency on MATLAB/Simulink, but QUARC may require that they are installed to successfully complete its own installation. The HIL SDK standalone can be installed without MATLAB present.
 
